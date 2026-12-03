@@ -139,6 +139,18 @@ If the check passes, download the image.
 owut download -V 25.12.6 --repositories-mode append --verbose
 ```
 
+### If you use PassWall or PassWall2
+
+On **OpenWrt 25.12.x**, configure the PassWall APK feeds and their public
+signing key using the project's instructions. Confirm that `apk update`
+completes without signature errors. Add the PassWall key to `/etc/sysupgrade.conf`
+using the AmneziaWG key example above and download a fresh configuration backup.
+Then run the `owut check` and `owut download` commands for 25.12 with `--repositories-mode append`.
+
+Before running `owut install`, check that `/tmp/firmware-manifest.json` lists
+`luci-app-passwall` or `luci-app-passwall2`, whichever you have installed. If
+the package you need is missing from the image, wait before installing it.
+
 ### If the check reports missing packages
 
 `missing to-version` means the package is unavailable for the target release.

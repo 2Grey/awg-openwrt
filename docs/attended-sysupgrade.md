@@ -144,6 +144,18 @@ owut check -V 25.12.6 --repositories-mode append --verbose
 owut download -V 25.12.6 --repositories-mode append --verbose
 ```
 
+### Если у вас установлен PassWall или PassWall2
+
+На **OpenWrt 25.12.x** подключите APK-репозитории PassWall и их публичный ключ
+по инструкции проекта. Убедитесь, что `apk update` проходит без ошибок подписи.
+Сохраните ключ PassWall при прошивке через `/etc/sysupgrade.conf`, как показано
+выше для ключа AmneziaWG, и обновите резервную копию. Затем выполните команды
+`owut check` и `owut download` с `--repositories-mode append` из раздела для 25.12.
+
+Перед `owut install` проверьте, что `/tmp/firmware-manifest.json` содержит
+`luci-app-passwall` или `luci-app-passwall2`, в зависимости от установленного
+пакета. Если нужного пакета в образе нет, отложите прошивку.
+
 ### Если проверка сообщает об отсутствующих пакетах
 
 Сообщение `missing to-version` означает, что указанный пакет недоступен для
