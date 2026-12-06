@@ -151,6 +151,24 @@ Before running `owut install`, check that `/tmp/firmware-manifest.json` lists
 `luci-app-passwall` or `luci-app-passwall2`, whichever you have installed. If
 the package you need is missing from the image, wait before installing it.
 
+### If you use splify2
+
+On **OpenWrt 25.12.x**, configure the APK feed for your router's architecture
+and its public signing key. Confirm that `apk update` completes without
+signature errors. [Configuring splify2-feed](https://github.com/2Grey/splify2-feed#как-подключить-фид)
+
+Add `/etc/apk/keys/splify2-feed.pem` to `/etc/sysupgrade.conf` using the example
+above and download a fresh configuration backup. Run `owut check` and
+`owut download` with `--repositories-mode append` to send the feed and key to
+ASU. Before running `owut install`, check that `/tmp/firmware-manifest.json`
+lists both `splify2` and `steer-core`.
+
+The feed is already allowed on `asu.twogrey.store`. For a self-hosted ASU
+instance, add `https://2grey.github.io/splify2-feed/` to
+`repository_allow_list`. With the standard `owut` client on **OpenWrt 24.10.x**,
+also configure the IPK feed for the target architecture and its public signing
+key in the server's ImageBuilder.
+
 ### If the check reports missing packages
 
 `missing to-version` means the package is unavailable for the target release.

@@ -156,6 +156,23 @@ owut download -V 25.12.6 --repositories-mode append --verbose
 `luci-app-passwall` или `luci-app-passwall2`, в зависимости от установленного
 пакета. Если нужного пакета в образе нет, отложите прошивку.
 
+### Если у вас установлен splify2
+
+На **OpenWrt 25.12.x** подключите APK-фид для архитектуры вашего роутера и его
+открытый ключ. Убедитесь, что `apk update` проходит без ошибок подписи.
+[Подключение splify2-feed](https://github.com/2Grey/splify2-feed#как-подключить-фид)
+
+Добавьте `/etc/apk/keys/splify2-feed.pem` в `/etc/sysupgrade.conf` по примеру выше и
+обновите резервную копию. Выполните `owut check` и `owut download` с
+`--repositories-mode append`, чтобы передать фид и ключ на ASU. Перед
+`owut install` проверьте, что `/tmp/firmware-manifest.json` содержит оба
+пакета `splify2` и `steer-core`.
+
+На `asu.twogrey.store` фид уже разрешён. Для собственного ASU добавьте
+`https://2grey.github.io/splify2-feed/` в `repository_allow_list`.
+При использовании штатного `owut` на **OpenWrt 24.10.x** дополнительно
+настройте IPK-фид для нужной архитектуры и открытый ключ в серверном ImageBuilder.
+
 ### Если проверка сообщает об отсутствующих пакетах
 
 Сообщение `missing to-version` означает, что указанный пакет недоступен для
