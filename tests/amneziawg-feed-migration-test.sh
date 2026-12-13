@@ -1,6 +1,6 @@
 #!/bin/sh
 
-SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+SCRIPT_DIR=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 AMNEZIAWG_FEED_INSTALL_SOURCE_ONLY=1
 export AMNEZIAWG_FEED_INSTALL_SOURCE_ONLY
 . "$SCRIPT_DIR/amneziawg-feed-install.sh"
@@ -92,10 +92,27 @@ assert_equal "luci-app-amneziawg" "$REMOVED_PACKAGE" \
 assert_not_contains '^[[:space:]]*apk[[:space:]][[:space:]]*upgrade' \
     "$SCRIPT_DIR/amneziawg-feed-install.sh" \
     "feed installer never runs unsupported apk package upgrades"
-assert_contains \
-    "apk add --upgrade --latest amneziawg-tools kmod-amneziawg luci-proto-amneziawg" \
-    "$SCRIPT_DIR/amneziawg-feed-install.sh" \
-    "APK migration updates only named AmneziaWG world constraints"
+apk() { printf '%s\n' "$*" > "$TEST_DIR/packages"; }
+opkg() { printf '%s\n' "$*" > "$TEST_DIR/packages"; }
+install_feed_packages >/dev/null
+assert_equal "add --upgrade --latest amneziawg-tools kmod-amneziawg luci-proto-amneziawg" \
+    "$(cat "$TEST_DIR/packages")" "APK migration updates only named AmneziaWG world constraints"
+INSTALL_TRANSLATION=1
+PACKAGE_MANAGER=opkg
+install_feed_packages >/dev/null
+assert_equal "install amneziawg-tools kmod-amneziawg luci-proto-amneziawg luci-i18n-amneziawg-ru" \
+    "$(cat "$TEST_DIR/packages")" "full opkg install includes requested translation"
+
+INSTALL_TRANSLATION=0
+parse_options -m
+REMOVED_PACKAGE=""
+install_feed_packages >/dev/null
+assert_equal "install amneziawg-tools kmod-amneziawg" "$(cat "$TEST_DIR/packages")" "minimal opkg packages"
+PACKAGE_MANAGER=apk
+install_feed_packages >/dev/null
+assert_equal "add --upgrade --latest amneziawg-tools kmod-amneziawg" \
+    "$(cat "$TEST_DIR/packages")" "minimal APK packages"
+assert_equal "" "$REMOVED_PACKAGE" "minimal mode preserves existing LuCI packages"
 
 LUCI_PROTOCOL_FILE="$TEST_DIR/amneziawg.js"
 printf '%s\n' \

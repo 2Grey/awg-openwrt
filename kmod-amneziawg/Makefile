@@ -3,7 +3,7 @@ include $(INCLUDE_DIR)/kernel.mk
 
 PKG_NAME:=kmod-amneziawg
 PKG_VERSION:=3.1.20261113.02
-PKG_RELEASE:=1
+PKG_RELEASE:=2
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL:=https://github.com/amnezia-vpn/amneziawg-linux-kernel-module.git
@@ -21,6 +21,7 @@ define KernelPackage/amneziawg
 	SUBMENU:=Network Support
 	TITLE:=AmneziaWG VPN Kernel Module
 	FILES:=$(PKG_BUILD_DIR)/$(MAKE_PATH)/amneziawg.ko
+	AUTOLOAD:=$(call AutoProbe,amneziawg)
 	DEPENDS:= \
 		+kmod-udptunnel4 \
 		+kmod-udptunnel6 \

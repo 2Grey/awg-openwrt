@@ -1,6 +1,6 @@
 #!/bin/sh
 
-SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+SCRIPT_DIR=$(CDPATH='' cd -- "$(dirname -- "$0")/.." && pwd)
 AMNEZIAWG_INSTALL_SOURCE_ONLY=1
 export AMNEZIAWG_INSTALL_SOURCE_ONLY
 . "$SCRIPT_DIR/amneziawg-install.sh"
@@ -124,9 +124,12 @@ assert_contains \
 printf '%s\n' \
     'https://slava-shchipunov.github.io/awg-openwrt/25.12.5/mediatek/filogic/packages.adb' \
     > "$APK_REPOSITORIES_DIR/customfeeds.list"
-remove_legacy_feeds >/dev/null
-assert_not_contains "$LEGACY_FEED_PATTERN" "$APK_REPOSITORIES_DIR/customfeeds.list" \
-    "manual installer removes legacy feed"
+PKG_MANAGER=apk
+AWG_FEED_URL=https://2grey.github.io/awg-openwrt/25.12.2/mediatek/filogic/packages.adb
+process_awg_feed_file report "$APK_REPOSITORIES_DIR/customfeeds.list" > "$TEST_DIR/report"
+assert_contains "slava-shchipunov.github.io" "$TEST_DIR/report" "manual installer detects legacy feed"
+process_awg_feed_file rewrite "$APK_REPOSITORIES_DIR/customfeeds.list" > "$TEST_DIR/rewrite"
+assert_contains "$AWG_FEED_URL" "$TEST_DIR/rewrite" "manual installer can replace legacy feed"
 
 REMOVED_PACKAGE=""
 is_pkg_installed() {
@@ -144,7 +147,7 @@ TOUCHED_PACKAGE_REPOSITORIES=0
 use_installed_awg_packages() {
     USED_INSTALLED_PACKAGES=1
 }
-remove_legacy_feeds() {
+check_existing_awg_feeds() {
     TOUCHED_PACKAGE_REPOSITORIES=1
 }
 check_repo() {

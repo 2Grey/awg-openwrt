@@ -39,6 +39,19 @@ This repository also publishes a full-featured [OpenWrt package feed](https://2g
 
 ## Installation
 
+### Minimal installation for splify2
+
+If splify2 manages your tunnels, run this command over SSH:
+
+```sh
+sh <(wget -O - https://raw.githubusercontent.com/2Grey/awg-openwrt/refs/heads/master/amneziawg-feed-install.sh) -m
+```
+
+The `-m` option installs `kmod-amneziawg`, `amneziawg-tools` and their dependencies.
+It preserves existing LuCI packages and skips interface setup and network restarts.
+Once the module is ready, open **splify2 → Plugins** and install `awg`.
+To manage interfaces in LuCI, use the full installation below.
+
 ### Via the custom package feed
 
 1. Install the packages from the signed feed. The exact OpenWrt version and target platform are detected automatically:
@@ -57,15 +70,19 @@ This repository also publishes a full-featured [OpenWrt package feed](https://2g
    `luci-app-amneziawg` package if it is installed. Existing interface
    configuration is not removed.
 
-2. Reboot the router to load the new kernel modules.
-3. Clear the browser cache for LuCI JavaScript: hard-refresh the page
-   (`Ctrl+F5`) or open LuCI in a private browser window. A regular page reload
-   may not be sufficient.
-4. Create a new interface using the `AmneziaWG VPN` protocol.
+2. Review the installation report. Both installers check the tools, module autoload
+   and running module version. They run `modprobe amneziawg` if needed.
+   If an older module remains loaded after an upgrade, the installer recommends a reboot.
+3. If `netifd` has yet to register AmneziaWG, enter `y` to restart the network.
+   This may disconnect SSH or LuCI. The default answer and runs without a terminal
+   defer the restart. You can run `/etc/init.d/network restart` later.
+4. Open **Network → Interfaces → Add new interface** in LuCI and select
+   `AmneziaWG VPN`. If LuCI shows a cached version, press `Ctrl+F5`.
 
 ### Via the setup script
 
-If you only need to install the packages, use the `amneziawg-install` script. It automatically downloads the packages for your device from this repository and also offers to configure an interface using the AmneziaWG protocol.
+The `amneziawg-install.sh` script downloads packages for your device from GitHub Releases
+and offers to configure an AmneziaWG interface.
 
 If another `awg-openwrt` feed is configured (including one for an older OpenWrt
 version), the script shows its URL and offers to abort installation, overwrite
@@ -114,7 +131,9 @@ Feed checks by `apk`/`opkg` use their configured URLs. Public mirrors are operat
 by third parties; availability depends on your network.
 
 > [!IMPORTANT]
-> On a clean installation, the script can load the kernel module and configure the interface without a reboot.
+> After saving interface settings, including imports with `-c`, the script asks for
+> confirmation before restarting the network. If you decline or run without a terminal,
+> apply the settings later with `/etc/init.d/network restart`.
 > If an older kernel module remains loaded after an upgrade, reboot the router and run the script again.
 > After updating the packages, also clear the browser cache for LuCI JavaScript:
 > hard-refresh the page (`Ctrl+F5`) or open LuCI in a private browser window.
@@ -124,6 +143,7 @@ Additional script options:
 | Option | Description |
 |--------|-------------|
 | `-e` | Do not install the localization package |
+| `-m` | Install only the module and tools for splify2. Incompatible with `-a`, `-c` and `-i` |
 | `-n` | Do not configure the AmneziaWG interface |
 | `-a` | Connection profile: 2.0, 3.0, 3.1, or auto (default: auto) |
 | `-c` | Import connection settings from a `.conf` file |

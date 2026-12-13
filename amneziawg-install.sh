@@ -23,6 +23,8 @@ LUCI_PROTOCOL_FILE=${LUCI_PROTOCOL_FILE:-/www/luci-static/resources/protocol/amn
 ASK_FOR_TRANSLATION=1
 ASK_FOR_INTERFACE_CONFIG=1
 SKIP_PACKAGE_INSTALL=0
+MINIMAL=0
+INTERFACE_CONFIGURED=0
 
 print_info() {
     printf '\033[32;1m%s\033[0m\n' "$*"
@@ -39,9 +41,10 @@ die() {
 
 usage() {
     cat <<EOF
-Usage: ${0##*/} [-h] [-e] [-n] [-s] [-a 2.0|3.0|3.1|auto] [-c FILE] [-i NAME]
+Usage: ${0##*/} [-h] [-e] [-m] [-n] [-s] [-a 2.0|3.0|3.1|auto] [-c FILE] [-i NAME]
     -h    show this help
     -e    do not install 'luci-i18n-amneziawg-ru' package
+    -m    install only the kernel module and tools (e.g. for splify2)
     -n    do not configure the amneziawg interface
     -s    skip package installation and use the installed AmneziaWG packages
     -a    connection profile: 2.0, 3.0, 3.1, or auto (default: auto)
@@ -59,17 +62,28 @@ EOF
 }
 
 parse_options() {
-    while getopts ":a:c:ehi:ns" OPT; do
+    INTERFACE_OPTIONS=0
+    while getopts ":a:c:ehi:mns" OPT; do
         case "$OPT" in
             h)
                 usage
                 exit 0
                 ;;
             e) ASK_FOR_TRANSLATION=0 ;;
+            m) MINIMAL=1 ;;
             n) ASK_FOR_INTERFACE_CONFIG=0 ;;
-            a) AWG_PROFILE=$OPTARG ;;
-            c) CONFIG_FILE=$OPTARG ;;
-            i) INTERFACE_NAME=$OPTARG ;;
+            a)
+                AWG_PROFILE=$OPTARG
+                INTERFACE_OPTIONS=1
+                ;;
+            c)
+                CONFIG_FILE=$OPTARG
+                INTERFACE_OPTIONS=1
+                ;;
+            i)
+                INTERFACE_NAME=$OPTARG
+                INTERFACE_OPTIONS=1
+                ;;
             s) SKIP_PACKAGE_INSTALL=1 ;;
             :)
                 printf 'Option -%s requires an argument\n' "$OPTARG" >&2
@@ -86,6 +100,11 @@ parse_options() {
     shift "$((OPTIND - 1))"
 
     [ "$#" -eq 0 ] || die "Unexpected positional arguments."
+    if [ "$MINIMAL" -eq 1 ]; then
+        [ "$INTERFACE_OPTIONS" -eq 0 ] || die "Option -m cannot be combined with -a, -c or -i."
+        ASK_FOR_INTERFACE_CONFIG=0
+        ASK_FOR_TRANSLATION=0
+    fi
 
     case "$AWG_PROFILE" in
         auto | 2.0 | 3.0 | 3.1) ;;
@@ -551,11 +570,6 @@ detect_installed_awg_version() {
     esac
 }
 
-extract_last_awg_release_from_log() {
-    sed -n 's/.*amneziawg: AmneziaWG \([^[:space:]]*\) loaded\..*/\1/p' |
-        tail -n 1
-}
-
 awg_profile_from_release() {
     case "$1" in
         3.1 | 3.1.*) printf '3.1\n' ;;
@@ -563,37 +577,6 @@ awg_profile_from_release() {
         1.* | 2.*) printf '2.0\n' ;;
         *) return 1 ;;
     esac
-}
-
-detect_running_awg_version() {
-    RUNNING_AWG_VERSION=""
-    RUNNING_AWG_IMPLEMENTATION=""
-    RUNNING_AWG_RELEASE=""
-
-    if [ ! -e /sys/module/amneziawg ]; then
-        modprobe amneziawg >/dev/null 2>&1 || true
-    fi
-
-    if [ ! -e /sys/module/amneziawg ]; then
-        if command -v amneziawg-go >/dev/null 2>&1; then
-            RUNNING_AWG_IMPLEMENTATION="amneziawg-go"
-        fi
-        return 0
-    fi
-
-    RUNNING_AWG_IMPLEMENTATION="kernel module"
-    if [ -r /sys/module/amneziawg/version ]; then
-        RUNNING_AWG_RELEASE=$(cat /sys/module/amneziawg/version 2>/dev/null || true)
-    fi
-
-    # Some OpenWrt builds omit MODULE_VERSION metadata, so sysfs has no
-    # version file. The load message still identifies the running module.
-    # Take the last match because a module can be replaced without a reboot.
-    if [ -z "$RUNNING_AWG_RELEASE" ] && command -v dmesg >/dev/null 2>&1; then
-        RUNNING_AWG_RELEASE=$(dmesg 2>/dev/null | extract_last_awg_release_from_log)
-    fi
-
-    RUNNING_AWG_VERSION=$(awg_profile_from_release "$RUNNING_AWG_RELEASE" 2>/dev/null || true)
 }
 
 config_get_value() {
@@ -699,14 +682,13 @@ select_awg_profile() {
         die "Installed packages provide AWG $AWG_VERSION, but the selected connection requires AWG $AWG_PROFILE. Publish/install matching AWG $AWG_PROFILE packages for this OpenWrt release first."
     fi
 
-    detect_running_awg_version
-    if [ "$RUNNING_AWG_IMPLEMENTATION" = "kernel module" ] &&
-        [ -z "$RUNNING_AWG_VERSION" ]; then
+    RUNNING_AWG_VERSION=$(awg_profile_from_release "$RUNNING_AWG_RELEASE" 2>/dev/null || true)
+    if [ -d "$MODULE_PATH" ] && [ -z "$RUNNING_AWG_VERSION" ]; then
         die "Unable to determine the active AmneziaWG kernel module version from sysfs or dmesg. Reload the module and run the script again."
     fi
     if [ -n "$RUNNING_AWG_VERSION" ] &&
         [ "$(awg_version_rank "$RUNNING_AWG_VERSION")" -lt "$PROFILE_RANK" ]; then
-        die "The active $RUNNING_AWG_IMPLEMENTATION is AWG $RUNNING_AWG_VERSION ($RUNNING_AWG_RELEASE), but profile $AWG_PROFILE requires a newer implementation. The module file may already be newer than the loaded module; if no AWG interface is active, reload it with: rmmod amneziawg && modprobe amneziawg"
+        die "The active kernel module is AWG $RUNNING_AWG_VERSION ($RUNNING_AWG_RELEASE), but profile $AWG_PROFILE requires a newer module. After updating and rebooting, rerun with -s."
     fi
 
     print_info "Using AWG $AWG_PROFILE connection profile on AWG $AWG_VERSION packages"
@@ -728,7 +710,9 @@ install_awg_packages() {
     BASE_URL="https://github.com/2Grey/awg-openwrt/releases/download/"
 
     detect_base_awg_version
-    remove_conflicting_luci_package "$LUCI_PACKAGE_NAME"
+    if [ "$MINIMAL" -eq 0 ]; then
+        remove_conflicting_luci_package "$LUCI_PACKAGE_NAME"
+    fi
 
     AWG_DIR=$(mktemp -d /tmp/amneziawg.XXXXXX) ||
         die "Unable to create a temporary download directory."
@@ -739,7 +723,9 @@ install_awg_packages() {
     detect_installed_awg_version
     print_info "Detected installed AWG stack: $AWG_VERSION"
 
-    install_release_package "$LUCI_PACKAGE_NAME"
+    if [ "$MINIMAL" -eq 0 ]; then
+        install_release_package "$LUCI_PACKAGE_NAME"
+    fi
 
     if [ "$AWG_VERSION" != "1.0" ] && [ "$ASK_FOR_TRANSLATION" -eq 1 ]; then
         if ask_yes_no \
@@ -760,7 +746,11 @@ use_installed_awg_packages() {
 
     detect_base_awg_version
 
-    for REQUIRED_PACKAGE in kmod-amneziawg amneziawg-tools "$LUCI_PACKAGE_NAME"; do
+    set -- kmod-amneziawg amneziawg-tools
+    if [ "$MINIMAL" -eq 0 ]; then
+        set -- "$@" "$LUCI_PACKAGE_NAME"
+    fi
+    for REQUIRED_PACKAGE in "$@"; do
         if ! is_pkg_installed "$REQUIRED_PACKAGE"; then
             die "Option -s requires the installed package ${REQUIRED_PACKAGE}. Install the complete AmneziaWG package set or run the script without -s."
         fi
@@ -800,15 +790,151 @@ verify_luci_parser() {
     print_info "Verified the installed AWG 3.x LuCI parser."
 }
 
-print_post_install_instructions() {
-    if [ "$SKIP_PACKAGE_INSTALL" -eq 1 ]; then
-        print_info "Package installation was skipped. If an older kernel module was loaded before the packages were replaced manually, reboot the router before using AmneziaWG."
-        print_info "Hard-refresh LuCI (Ctrl+F5) or open it in a private browser window to avoid cached JavaScript."
-    else
-        print_info "Reboot the router before using the updated AmneziaWG kernel module."
-        print_info "After reboot, hard-refresh LuCI (Ctrl+F5) or open it in a private browser window to avoid cached JavaScript."
+# Both installers run standalone via wget. Keep this block identical.
+SYS_MODULE_DIR=${SYS_MODULE_DIR:-/sys/module}
+MODULES_D_DIR=${MODULES_D_DIR:-/etc/modules.d}
+MODULE_PATH="$SYS_MODULE_DIR/amneziawg"
+MODULE_WAS_LOADED=0
+REBOOT_REQUIRED=0
+
+installed_module_release() {
+    # OpenWrt prefixes the module release with the kernel version and
+    # appends the packaging revision, e.g. 6.12.112.3.1.20261113.02-r2.
+    case "$1" in
+        apk) apk list -I kmod-amneziawg 2>/dev/null |
+            awk '/^kmod-amneziawg-[0-9]/ { sub(/^kmod-amneziawg-/, "", $1); print $1; exit }' ;;
+        opkg) opkg status kmod-amneziawg 2>/dev/null |
+            awk '/^Version: / { print $2; exit }' ;;
+    esac | awk -v prefix="$(uname -r)." '
+        index($0, prefix) == 1 { sub(/-r[0-9]+$/, ""); print substr($0, length(prefix) + 1) }
+    '
+}
+
+remember_loaded_module() {
+    if [ -d "$MODULE_PATH" ]; then
+        MODULE_WAS_LOADED=1
+        PREVIOUS_MODULE_RELEASE=$(installed_module_release "$1")
     fi
 }
+
+extract_last_awg_release_from_log() {
+    sed -n 's/.*amneziawg: AmneziaWG \([^[:space:]]*\) loaded\..*/\1/p' |
+        tail -n 1
+}
+
+loaded_module_release() {
+    if [ -r "$MODULE_PATH/version" ] && IFS= read -r release < "$MODULE_PATH/version" && [ -n "$release" ]; then
+        printf '%s\n' "$release"
+    else
+        dmesg 2>/dev/null | extract_last_awg_release_from_log
+    fi
+}
+
+check_awg_runtime() {
+    printf '\nAmneziaWG installation check\n'
+    INSTALLED_MODULE_RELEASE=$(installed_module_release "$1")
+    printf '[OK] kmod-amneziawg installed (%s).\n' "${INSTALLED_MODULE_RELEASE:-version unknown}"
+    if grep -Eq '^[[:space:]]*amneziawg([[:space:]]|$)' "$MODULES_D_DIR"/* 2>/dev/null; then
+        printf '[OK] Kernel module autoload configured.\n'
+    else
+        printf '[!] No autoload entry in %s. After reboot, run modprobe amneziawg if needed.\n' "$MODULES_D_DIR"
+    fi
+
+    AWG_TOOLS_VERSION=$(awg --version) || die "Unable to run awg --version. Check amneziawg-tools."
+    [ -n "$AWG_TOOLS_VERSION" ] || die "awg --version returned no version."
+    printf '[OK] %s\n' "$AWG_TOOLS_VERSION"
+    if [ ! -d "$MODULE_PATH" ]; then
+        modprobe amneziawg || printf '[!] modprobe amneziawg failed.\n' >&2
+    fi
+    if [ ! -d "$MODULE_PATH" ]; then
+        dmesg 2>/dev/null | grep -i amneziawg | tail -n 5 >&2
+        if [ "$MINIMAL" -eq 0 ] && command -v amneziawg-go >/dev/null 2>&1; then
+            printf '[!] Kernel module unavailable. Using the installed amneziawg-go fallback.\n'
+            RUNNING_AWG_RELEASE=""
+            return 0
+        fi
+        die "AmneziaWG failed to load. Check kmod-amneziawg for kernel $(uname -r) and the errors above."
+    fi
+
+    RUNNING_AWG_RELEASE=$(loaded_module_release)
+    printf '[OK] Kernel module loaded (%s).\n' "${RUNNING_AWG_RELEASE:-version unknown}"
+    # The old module can stay resident across a package upgrade. If the
+    # kernel log has rotated, compare the pre/post package releases instead.
+    previous=${RUNNING_AWG_RELEASE:-${PREVIOUS_MODULE_RELEASE:-}}
+    if [ "$MODULE_WAS_LOADED" -eq 1 ] && [ -n "$previous" ] &&
+        [ -n "$INSTALLED_MODULE_RELEASE" ] && [ "$previous" != "$INSTALLED_MODULE_RELEASE" ]; then
+        REBOOT_REQUIRED=1
+        printf '[!] Reboot the router to activate AmneziaWG %s. The module was already loaded before installation.\n' "$INSTALLED_MODULE_RELEASE"
+    elif [ "$MODULE_WAS_LOADED" -eq 1 ] &&
+        { [ -z "$RUNNING_AWG_RELEASE" ] || [ -z "$INSTALLED_MODULE_RELEASE" ]; }; then
+        printf '[!] Unable to compare the loaded and installed module versions.\n'
+    else
+        printf '[OK] Kernel module ready. No router reboot needed.\n'
+    fi
+    case "$RUNNING_AWG_RELEASE/$AWG_TOOLS_VERSION" in
+        3.1.*/*'amneziawg-tools v3.1.'*) printf '[OK] Kernel module and tools support AWG 3.1.\n' ;;
+    esac
+}
+
+network_protocol_state() {
+    handlers=$(ubus call network get_proto_handlers 2>/dev/null) || return 2
+    [ -n "$handlers" ] || return 2
+    printf '%s\n' "$handlers" | grep -Eq '"amneziawg"[[:space:]]*:'
+}
+
+confirm_network_restart() {
+    [ -t 0 ] || return 1
+    printf 'Restarting the network may disconnect SSH and LuCI.\nRestart network now? [y/N] '
+    IFS= read -r answer || return 1
+    case "$answer" in
+        y | Y | yes | YES) return 0 ;;
+        *) return 1 ;;
+    esac
+}
+
+restart_network() {
+    /etc/init.d/network restart
+}
+
+check_network_protocol() {
+    settings_saved=$1
+    if ubus list luci.amneziawg 2>/dev/null | grep -qx 'luci\.amneziawg'; then
+        printf '[OK] LuCI AmneziaWG RPC service available.\n'
+    else
+        printf '[!] LuCI AmneziaWG RPC service unavailable. Check /etc/init.d/rpcd status.\n'
+    fi
+    state=0
+    network_protocol_state || state=$?
+    if [ "$state" -eq 0 ]; then
+        printf '[OK] AmneziaWG registered in netifd.\n'
+        [ "$settings_saved" -eq 1 ] || return 0
+    elif [ "$state" -eq 2 ]; then
+        printf '[!] Cannot query netifd. Check ubus call network get_proto_handlers.\n'
+        [ "$settings_saved" -eq 1 ] || return 0
+    else
+        printf '[!] AmneziaWG is missing from netifd.\n'
+    fi
+
+    if [ "$settings_saved" -eq 1 ]; then
+        printf 'Interface settings saved.\n'
+    fi
+    [ "$REBOOT_REQUIRED" -eq 0 ] || return 0
+    if ! confirm_network_restart; then
+        printf 'To apply the network changes later, run /etc/init.d/network restart\n'
+        return 0
+    fi
+
+    restart_network || die "Network restart failed. Check /etc/init.d/network status."
+    attempts=5
+    until network_protocol_state; do
+        [ "$attempts" -gt 0 ] ||
+            die "Could not verify AmneziaWG after restart. Check ubus call network get_proto_handlers and logread -e netifd."
+        attempts=$((attempts - 1))
+        sleep 1
+    done
+    printf '[OK] AmneziaWG registered in netifd after restart.\n'
+}
+# End standalone installation checks.
 
 read_prompt() {
     PROMPT_TEXT=$1
@@ -1272,13 +1398,17 @@ configure_amneziawg_interface() {
     ensure_firewall_forwarding
     uci commit firewall
 
-    service network restart
+    INTERFACE_CONFIGURED=1
 }
 
 main() {
     parse_options "$@"
     detect_package_manager
+    remember_loaded_module "$PKG_MANAGER"
     prepare_awg_packages
+    is_pkg_installed kmod-amneziawg || die "kmod-amneziawg is missing after installation."
+    check_awg_runtime "$PKG_MANAGER"
+    [ "$MINIMAL" -eq 0 ] || return 0
     verify_luci_parser
 
     if [ "$ASK_FOR_INTERFACE_CONFIG" -eq 1 ]; then
@@ -1291,7 +1421,8 @@ main() {
         fi
     fi
 
-    print_post_install_instructions
+    check_network_protocol "$INTERFACE_CONFIGURED"
+    print_info "If LuCI shows an old version, hard-refresh the page (Ctrl+F5)."
 }
 
 trap cleanup_downloads 0
