@@ -221,6 +221,12 @@ sh <(wget -O - https://raw.githubusercontent.com/2Grey/awg-openwrt/refs/heads/ma
 
 Сборки для более старых версий OpenWrt доступны в репозитории [Slava-Shchipunov/awg-openwrt](https://github.com/Slava-Shchipunov/awg-openwrt).
 
+### Сборка для всех стабильных версий OpenWrt
+
+Откройте **Actions → Build OpenWrt Packages (All Versions) → Run workflow** и выберите ветку с нужными исходниками. Оставьте оба поля пустыми для сборки всех платформ. Для выборочной сборки укажите оба фильтра, например `targets` = `mediatek` и `subtargets` = `filogic`. Нажмите **Run workflow**.
+
+Workflow берёт опубликованные стабильные релизы этого репозитория с тегами `vX.Y.Z` и обновляет пакеты в каждом из них. Версии собираются по одной, платформы внутри версии — параллельно. При ошибке сборка остальных версий продолжится, а общий запуск завершится с ошибкой. Feed и Snapshot запускаются отдельно.
+
 ### Сборка для всех поддерживаемых устройств
 
 1. Создайте форк этого репозитория.
@@ -241,7 +247,7 @@ sh <(wget -O - https://raw.githubusercontent.com/2Grey/awg-openwrt/refs/heads/ma
 
 1. Создайте форк этого репозитория.
 2. Перейдите на вкладку **Actions** и включите GitHub Actions — по умолчанию они отключены в форках.
-3. В списке workflow слева выберите **Create Release on Tag**.
+3. В списке workflow слева выберите **Build OpenWrt Packages**.
 4. Нажмите **Run workflow**.
 5. Укажите версию OpenWrt, например `24.10.8`; список `target` через запятую, например `stm32,ramips`; и список `subtarget` через запятую, например `stm32mp1,mt7621`. Сборка будет выполнена только для существующих пар `target/subtarget`.
 6. Нажмите **Run workflow**. Сборка для одного устройства обычно занимает 10–15 минут; после её завершения будет создан релиз для указанной версии OpenWrt.

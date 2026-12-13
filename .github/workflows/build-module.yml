@@ -10,6 +10,10 @@ on:
       tag_name:
         required: true
         type: string
+      targets:
+        type: string
+      subtargets:
+        type: string
   workflow_dispatch:
     inputs:
       version:
@@ -42,33 +46,16 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Get OpenWRT version from inputs or tag
-        run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "VERSION=${{ inputs.version }}" >> "$GITHUB_ENV"
-
-            if [ -n "${{ inputs.targets }}" ]; then
-              echo "TARGETS=${{ inputs.targets }}" >> "$GITHUB_ENV"
-            fi
-
-            if [ -n "${{ inputs.subtargets }}" ]; then
-              echo "SUBTARGETS=${{ inputs.subtargets }}" >> "$GITHUB_ENV"
-            fi
-
-          elif [ "${{ github.event_name }}" = "workflow_call" ]; then
-            echo "VERSION=${{ inputs.tag_name }}" >> "$GITHUB_ENV"
-
-          else
-            echo "VERSION=${GITHUB_REF/refs\/tags\/v/}" >> "$GITHUB_ENV"
-          fi
-
       - name: Install dependencies
         run: npm install
 
       - name: Generate Job Config
         id: generate-config
-        run: node index.js ${{ env.VERSION }} "${{ env.TARGETS }}" "${{ env.SUBTARGETS }}"
+        run: node index.js "${VERSION#v}" "$TARGETS" "$SUBTARGETS"
         env:
+          VERSION: ${{ inputs.tag_name || inputs.version || github.ref_name }}
+          TARGETS: ${{ inputs.targets }}
+          SUBTARGETS: ${{ inputs.subtargets }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   build:

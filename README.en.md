@@ -215,6 +215,12 @@ This repository includes a script that retrieves the list of supported platforms
 
 Builds for older OpenWrt versions are available in the [Slava-Shchipunov/awg-openwrt](https://github.com/Slava-Shchipunov/awg-openwrt) repository.
 
+### Building for all stable OpenWrt versions
+
+Open **Actions → Build OpenWrt Packages (All Versions) → Run workflow** and select the branch containing the source to build. Leave both fields empty to build all platforms. To limit the build, set both filters, for example `targets` = `mediatek` and `subtargets` = `filogic`. Click **Run workflow**.
+
+The workflow updates packages in every published stable release in this repository tagged `vX.Y.Z`. It builds one version at a time, with platforms running in parallel within each version. If a build fails, the remaining versions still run and the overall run reports a failure. Feed and Snapshot run separately.
+
 ### Building for all supported devices
 
 1. Create a fork of this repository.
@@ -235,7 +241,7 @@ The current AWG 3.1 stack, which is compatible with AWG 2.0 and 3.0 connection p
 
 1. Create a fork of this repository.
 2. Open the **Actions** tab and enable GitHub Actions. They are disabled by default in forks.
-3. Select **Create Release on Tag** from the workflow list on the left.
+3. Select **Build OpenWrt Packages** from the workflow list on the left.
 4. Click **Run workflow**.
 5. Enter the OpenWrt version, for example `24.10.8`; a comma-separated list of `target` values, for example `stm32,ramips`; and a comma-separated list of `subtarget` values, for example `stm32mp1,mt7621`. Only existing `target/subtarget` pairs are built.
 6. Click **Run workflow**. A build for one device usually takes 10–15 minutes; after it completes, a release is created for the specified OpenWrt version.

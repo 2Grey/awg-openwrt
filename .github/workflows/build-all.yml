@@ -1,0 +1,64 @@
+name: Build OpenWrt Packages (All Versions)
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: 'Targets (comma-separated, leave both filters empty for all platforms)'
+        type: string
+      subtargets:
+        description: 'Subtargets (comma-separated, required when filtering targets)'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-openwrt-all-versions
+  cancel-in-progress: false
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    outputs:
+      versions: ${{ steps.releases.outputs.versions }}
+    steps:
+      - name: List stable OpenWrt releases
+        id: releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TARGETS: ${{ inputs.targets }}
+          SUBTARGETS: ${{ inputs.subtargets }}
+        run: |
+          set -euo pipefail
+          if [[ -n "$TARGETS$SUBTARGETS" && ( ! "$TARGETS" =~ [^,[:space:]] || ! "$SUBTARGETS" =~ [^,[:space:]] ) ]]; then
+            echo "::error::Set both targets and subtargets, or leave both empty."
+            exit 1
+          fi
+
+          versions=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 \
+            --exclude-drafts --exclude-pre-releases --json tagName |
+            jq -ce '[.[].tagName | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$")) | ltrimstr("v")]
+              | unique | sort_by(split(".") | map(tonumber)) | reverse')
+          if [[ "$versions" == "[]" ]]; then
+            echo "::error::No published OpenWrt releases with tags matching vX.Y.Z."
+            exit 1
+          fi
+          echo "OpenWrt versions: $versions"
+          echo "versions=$versions" >> "$GITHUB_OUTPUT"
+
+  build:
+    name: OpenWrt ${{ matrix.version }}
+    needs: versions
+    permissions:
+      contents: write
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        version: ${{ fromJSON(needs.versions.outputs.versions) }}
+    uses: ./.github/workflows/build-module.yml
+    with:
+      tag_name: ${{ matrix.version }}
+      targets: ${{ inputs.targets }}
+      subtargets: ${{ inputs.subtargets }}
