@@ -215,11 +215,11 @@ This repository includes a script that retrieves the list of supported platforms
 
 Builds for older OpenWrt versions are available in the [Slava-Shchipunov/awg-openwrt](https://github.com/Slava-Shchipunov/awg-openwrt) repository.
 
-### Building for all stable OpenWrt versions
+### Building for one OpenWrt release series
 
-Open **Actions → Build OpenWrt Packages (All Versions) → Run workflow** and select the branch containing the source to build. Leave both fields empty to build all platforms. To limit the build, set both filters, for example `targets` = `mediatek` and `subtargets` = `filogic`. Click **Run workflow**.
+Open **Actions → Build OpenWrt Packages (By Series) → Run workflow** and select the source branch and OpenWrt release series (`25.12` or `24.10`). Leave both filters empty to build all platforms. To limit the build, set both filters, for example `targets` = `mediatek` and `subtargets` = `filogic`. Click **Run workflow**.
 
-The workflow updates packages in every published stable release in this repository tagged `vX.Y.Z`. It builds one version at a time, with platforms running in parallel within each version. If a build fails, the remaining versions still run and the overall run reports a failure. Feed and Snapshot run separately.
+Start each series separately. Both series can run at the same time and share the available runners. Within each series, the workflow updates packages in every published stable release one version at a time, with platforms running in parallel. If a build fails, the remaining versions still run and the series run reports a failure. Feed and Snapshot run separately.
 
 ### Building for all supported devices
 

@@ -1,8 +1,16 @@
-name: Build OpenWrt Packages (All Versions)
+name: Build OpenWrt Packages (By Series)
+run-name: "Build packages for OpenWrt ${{ inputs.series }}.x"
 
 on:
   workflow_dispatch:
     inputs:
+      series:
+        description: 'OpenWrt release series'
+        required: true
+        type: choice
+        options:
+          - '25.12'
+          - '24.10'
       targets:
         description: 'Targets (comma-separated, leave both filters empty for all platforms)'
         type: string
@@ -14,7 +22,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: build-openwrt-all-versions
+  group: build-openwrt-series-${{ inputs.series }}
   cancel-in-progress: false
 
 jobs:
@@ -27,6 +35,7 @@ jobs:
         id: releases
         env:
           GH_TOKEN: ${{ github.token }}
+          SERIES: ${{ inputs.series }}
           TARGETS: ${{ inputs.targets }}
           SUBTARGETS: ${{ inputs.subtargets }}
         run: |
@@ -38,10 +47,12 @@ jobs:
 
           versions=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 \
             --exclude-drafts --exclude-pre-releases --json tagName |
-            jq -ce '[.[].tagName | select(test("^v[0-9]+[.][0-9]+[.][0-9]+$")) | ltrimstr("v")]
+            jq -ce --arg series "$SERIES" '[.[].tagName
+              | select(startswith("v" + $series + ".") and test("^v[0-9]+[.][0-9]+[.][0-9]+$"))
+              | ltrimstr("v")]
               | unique | sort_by(split(".") | map(tonumber)) | reverse')
           if [[ "$versions" == "[]" ]]; then
-            echo "::error::No published OpenWrt releases with tags matching vX.Y.Z."
+            echo "::error::No published stable releases for OpenWrt $SERIES.x."
             exit 1
           fi
           echo "OpenWrt versions: $versions"

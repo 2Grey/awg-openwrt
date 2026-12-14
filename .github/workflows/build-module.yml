@@ -60,7 +60,8 @@ jobs:
 
   build:
     name: "v${{ matrix.build_env.tag }} - ${{ matrix.build_env.pkgarch}} :: ${{ matrix.build_env.target}}/${{ matrix.build_env.subtarget}} build"
-    runs-on: ubuntu-latest
+    # OpenWrt 24.10.0–24.10.5 SDKs require GNU install and reject uutils.
+    runs-on: ${{ startsWith(matrix.build_env.tag, '24.10.') && 'ubuntu-24.04' || 'ubuntu-latest' }}
     needs: generate-config
     strategy:
       matrix:
