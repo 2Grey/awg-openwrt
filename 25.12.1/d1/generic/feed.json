@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "riscv64_generic",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~597d36b855ccc00b5c36b63c8742a017-r1"
+  }
 }

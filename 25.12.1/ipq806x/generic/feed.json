@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "arm_cortex-a15_neon-vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~ce4fda09ec43926c9d3289d2b34fb9b1-r1"
+  }
 }

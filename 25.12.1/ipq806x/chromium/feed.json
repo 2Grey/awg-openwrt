@@ -4,5 +4,10 @@
   "subtarget": "chromium",
   "pkgarch": "arm_cortex-a15_neon-vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~82a726ba29edc2aac02c4dacfa1e00e8-r1"
+  }
 }

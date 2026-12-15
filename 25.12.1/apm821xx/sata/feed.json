@@ -4,5 +4,10 @@
   "subtarget": "sata",
   "pkgarch": "powerpc_464fp",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~ed8fe5ab84abb0046755cb503321d16f-r1"
+  }
 }
