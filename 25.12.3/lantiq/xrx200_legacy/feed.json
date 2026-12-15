@@ -4,5 +4,10 @@
   "subtarget": "xrx200_legacy",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~5b7c63f2928ef14d07789174b006b99e-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "tiny",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~00b151e548bed78f424f4aa1075ad709-r1"
+  }
 }

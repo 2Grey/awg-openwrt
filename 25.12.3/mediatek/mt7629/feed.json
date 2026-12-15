@@ -4,5 +4,10 @@
   "subtarget": "mt7629",
   "pkgarch": "arm_cortex-a7",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~538c82efc75e5d4fac2e8beb3751a0c1-r1"
+  }
 }

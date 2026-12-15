@@ -4,5 +4,10 @@
   "subtarget": "bcm2708",
   "pkgarch": "arm_arm1176jzf-s_vfp",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~08431ef796f821f9f7bb6c582aad4d39-r1"
+  }
 }

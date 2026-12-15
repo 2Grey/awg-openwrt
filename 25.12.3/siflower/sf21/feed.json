@@ -4,5 +4,10 @@
   "subtarget": "sf21",
   "pkgarch": "riscv64_generic",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~346f7d61fc0e0d59a7c800f299cfb5fd-r1"
+  }
 }

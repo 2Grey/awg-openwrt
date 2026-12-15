@@ -4,5 +4,10 @@
   "subtarget": "cortexa8",
   "pkgarch": "arm_cortex-a8_vfpv3",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~7dd40b8dca13b7054e9e80e65825a96c-r1"
+  }
 }

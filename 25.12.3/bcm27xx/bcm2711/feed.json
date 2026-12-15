@@ -4,5 +4,10 @@
   "subtarget": "bcm2711",
   "pkgarch": "aarch64_cortex-a72",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~9cde02caaade33a8c0d80de6a982eb6f-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "rtl838x",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~c84cf0ca8c13ed6fa7a7688232f5bb54-r1"
+  }
 }

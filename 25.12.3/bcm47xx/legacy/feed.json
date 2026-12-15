@@ -4,5 +4,10 @@
   "subtarget": "legacy",
   "pkgarch": "mipsel_mips32",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.85",
+    "package_version": "6.12.85~6cedc57537addb0a18503d0cd2ed0e4d-r1"
+  }
 }

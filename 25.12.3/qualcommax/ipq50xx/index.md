@@ -47,6 +47,7 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg-6.12.85.3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/kmod-amneziawg-6.12.85.3.1.20260812-r1.apk)
 - [kmod-amneziawg-6.12.85.3.1.20260828-r1.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/kmod-amneziawg-6.12.85.3.1.20260828-r1.apk)
 - [kmod-amneziawg-6.12.85.3.1.20260906-r1.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/kmod-amneziawg-6.12.85.3.1.20260906-r1.apk)
+- [kmod-amneziawg-6.12.85.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/kmod-amneziawg-6.12.85.3.1.20261113.02-r2.apk)
 - [kmod-amneziawg_v25.12.3_aarch64_cortex-a53_qualcommax_ipq50xx.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/kmod-amneziawg_v25.12.3_aarch64_cortex-a53_qualcommax_ipq50xx.apk)
 - [luci-i18n-amneziawg-ru-0.260808.23391.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/luci-i18n-amneziawg-ru-0.260808.23391.apk)
 - [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/luci-i18n-amneziawg-ru-0.apk)
@@ -57,3 +58,4 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/luci-proto-amneziawg-3.1.1-r2.apk)
 - [luci-proto-amneziawg_v25.12.3_aarch64_cortex-a53_qualcommax_ipq50xx.apk](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/luci-proto-amneziawg_v25.12.3_aarch64_cortex-a53_qualcommax_ipq50xx.apk)
 - [packages.adb](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.3/qualcommax/ipq50xx/sha256sums.txt)
