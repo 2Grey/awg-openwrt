@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "stm32",
+  "subtarget": "stm32mp1",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~5784ee977dee11daef8cef18d6fb087f-r1"
+  }
+}

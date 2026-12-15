@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "bmips",
+  "subtarget": "bcm6318",
+  "pkgarch": "mips_mips32",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~5ee2424067821656777c8ffed84cc583-r1"
+  }
+}

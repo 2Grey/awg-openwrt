@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "at91",
+  "subtarget": "sam9x",
+  "pkgarch": "arm_arm926ej-s",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~3c5be80c6aa7b082a40facfbd6d464d3-r1"
+  }
+}

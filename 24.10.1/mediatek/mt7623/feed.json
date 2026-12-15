@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "mediatek",
+  "subtarget": "mt7623",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~d50944cc694d7e0d07619e22b2e3634e-r1"
+  }
+}

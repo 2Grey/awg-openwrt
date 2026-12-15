@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "octeon",
+  "subtarget": "generic",
+  "pkgarch": "mips64_octeonplus",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~191584e2c986b8c33afcb02ef6ea9296-r1"
+  }
+}

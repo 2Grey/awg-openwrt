@@ -1,0 +1,53 @@
+Package: amneziawg-tools
+Version: 3.1.20260812-r1
+Depends: libc, ip, ip, kmod-amneziawg
+License: GPL-2.0
+Section: net
+URL: https://amnezia.org/
+Architecture: riscv64_riscv64
+Installed-Size: 81920
+Filename: amneziawg-tools_v24.10.1_riscv64_riscv64_starfive_generic.ipk
+Size: 37160
+SHA256sum: 6438d7a8146d1c76a69e6991660dfd2185bad0164ccc5f52be2b28a4d2f60f96
+Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
+ high privacy requirements.
+ 
+ This package provides the userspace control program for AmneziaWG,
+ `awg`, a netifd protocol helper, and a re-resolve watchdog script.
+
+Package: kmod-amneziawg
+Version: 6.6.86.3.1.20261113.02-r2
+Depends: kernel (=6.6.86~cb7a8d0451bbded217798727deb56eb9-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
+Section: kernel
+Architecture: riscv64_riscv64
+Installed-Size: 215040
+Filename: kmod-amneziawg_v24.10.1_riscv64_riscv64_starfive_generic.ipk
+Size: 63093
+SHA256sum: 52607d9e90764f9f230b6e5242fe52a19e7200787e796f78e034c33aa0efe14b
+Description:  AmneziaWG VPN Kernel Module
+
+Package: luci-i18n-amneziawg-ru
+Version: 0
+Depends: libc, luci-proto-amneziawg
+License: Apache-2.0
+Section: luci
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-amneziawg-ru_v24.10.1_riscv64_riscv64_starfive_generic.ipk
+Size: 6003
+SHA256sum: 32787cd0ba96fb738ae76d5e5f4dc0545e0bb06125e6603c5780aa919f3130f2
+Description:  Translation for luci-proto-amneziawg - Русский (Russian)
+
+Package: luci-proto-amneziawg
+Version: 3.1.1-r2
+Depends: libc, amneziawg-tools, ucode, luci-lib-uqr, resolveip
+License: Apache-2.0
+Section: luci
+URL: https://github.com/openwrt/luci
+Architecture: all
+Installed-Size: 133120
+Filename: luci-proto-amneziawg_v24.10.1_riscv64_riscv64_starfive_generic.ipk
+Size: 36798
+SHA256sum: 7ce88147d57fa26990a50ab706a4fbdb438d25ffbb0657b92e69ca9abe17187b
+Description:  Provides support and Web UI for AmneziaWG VPN
+

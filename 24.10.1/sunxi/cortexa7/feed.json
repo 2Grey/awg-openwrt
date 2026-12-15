@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "sunxi",
+  "subtarget": "cortexa7",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~cd5ee3f3147c22cabc4399e28ac53629-r1"
+  }
+}

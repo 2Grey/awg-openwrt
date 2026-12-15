@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "bcm27xx",
+  "subtarget": "bcm2708",
+  "pkgarch": "arm_arm1176jzf-s_vfp",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~e94596acb9040fd886a27903217d5893-r1"
+  }
+}

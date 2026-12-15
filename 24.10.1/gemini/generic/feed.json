@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "gemini",
+  "subtarget": "generic",
+  "pkgarch": "arm_fa526",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~9714f71bad3080a8fcfb14408e178d47-r1"
+  }
+}

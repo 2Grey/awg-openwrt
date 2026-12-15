@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "ramips",
+  "subtarget": "rt305x",
+  "pkgarch": "mipsel_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~b208e7d25fe887712b678acd46953368-r1"
+  }
+}

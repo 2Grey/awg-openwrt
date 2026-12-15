@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "layerscape",
+  "subtarget": "armv7",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~3230257c120b381148626b5ee0db1793-r1"
+  }
+}

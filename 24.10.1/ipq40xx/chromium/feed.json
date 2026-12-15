@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "ipq40xx",
+  "subtarget": "chromium",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~3e8cc23d92c8db009328ee1e5709b389-r1"
+  }
+}

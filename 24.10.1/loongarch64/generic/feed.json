@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "loongarch64",
+  "subtarget": "generic",
+  "pkgarch": "loongarch64_generic",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~04ede6a109aa6878e75b2463978863b1-r1"
+  }
+}

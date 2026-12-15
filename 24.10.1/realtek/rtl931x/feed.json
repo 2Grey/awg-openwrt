@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "realtek",
+  "subtarget": "rtl931x",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~8e652e666e6ebd4123beda84daaf012e-r1"
+  }
+}

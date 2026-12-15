@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "bcm47xx",
+  "subtarget": "mips74k",
+  "pkgarch": "mipsel_74kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~979164a6d1317029ceea9f20639aa754-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "realtek",
+  "subtarget": "rtl839x",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~1bf24c8a4f46fa3f72179047a517df71-r1"
+  }
+}

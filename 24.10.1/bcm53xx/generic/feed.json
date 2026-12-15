@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "bcm53xx",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~9d23f354828a5189db1a35e4f3bd27cd-r1"
+  }
+}

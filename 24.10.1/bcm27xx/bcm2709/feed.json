@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "bcm27xx",
+  "subtarget": "bcm2709",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~438c18e8d447469d82de45d3f41f1eeb-r1"
+  }
+}

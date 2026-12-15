@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "mediatek",
+  "subtarget": "mt7622",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~58358daaaf7179148d9bd1dccc220a17-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "x86",
+  "subtarget": "generic",
+  "pkgarch": "i386_pentium4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~1574ac9bc0ae1e7c064ca9bfff396adb-r1"
+  }
+}

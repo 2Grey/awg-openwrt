@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "mvebu",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~a7bd651bd1ea1a3307d9e25814256a83-r1"
+  }
+}

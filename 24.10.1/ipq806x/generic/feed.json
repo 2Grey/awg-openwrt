@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "ipq806x",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a15_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~03cbb814ed4350f377187a10d1839c55-r1"
+  }
+}

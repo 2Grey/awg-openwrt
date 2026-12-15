@@ -1,0 +1,13 @@
+{
+  "version": "24.10.1",
+  "target": "x86",
+  "subtarget": "legacy",
+  "pkgarch": "i386_pentium-mmx",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.86",
+    "package_version": "6.6.86~a4d4e3f981c034bb88dffabef96da72c-r1"
+  }
+}
