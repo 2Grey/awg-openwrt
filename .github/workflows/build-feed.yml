@@ -655,6 +655,9 @@ jobs:
           name: feed-${{ needs.generate-config.outputs.package-format }}-${{ inputs.version }}
           path: gh-pages-content
 
+      - name: Remove obsolete APKs from verified feeds
+        run: python3 .github/scripts/prune-feed-apks.py gh-pages-content
+
       - name: Generate GitHub Pages site
         run: |
           set -euo pipefail
