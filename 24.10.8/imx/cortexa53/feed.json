@@ -4,5 +4,10 @@
   "subtarget": "cortexa53",
   "pkgarch": "aarch64_cortex-a53",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~cff66b2fd1797391c30dfd2be919e20c-r1"
+  }
 }

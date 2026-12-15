@@ -4,5 +4,10 @@
   "subtarget": "be",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~b5b2ee77c50911ce9221b9fa6507eee3-r1"
+  }
 }

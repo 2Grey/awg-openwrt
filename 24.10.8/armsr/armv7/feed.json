@@ -4,5 +4,10 @@
   "subtarget": "armv7",
   "pkgarch": "arm_cortex-a15_neon-vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~19018ecf4f544fcb75fc3005a72d1194-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "filogic",
   "pkgarch": "aarch64_cortex-a53",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~43cbcde0affaaf16309bb4ab09799e9a-r1"
+  }
 }

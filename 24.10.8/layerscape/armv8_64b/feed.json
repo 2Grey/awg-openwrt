@@ -4,5 +4,10 @@
   "subtarget": "armv8_64b",
   "pkgarch": "aarch64_generic",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~37da2f7bb4917b4783a5b3892d1b644c-r1"
+  }
 }

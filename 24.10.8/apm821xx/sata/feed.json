@@ -4,5 +4,10 @@
   "subtarget": "sata",
   "pkgarch": "powerpc_464fp",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~1866a417e8d08135b9d2c04249f3c250-r1"
+  }
 }

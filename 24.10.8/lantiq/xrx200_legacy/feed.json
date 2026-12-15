@@ -4,5 +4,10 @@
   "subtarget": "xrx200_legacy",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~e148d7a12945377e104cdbf9df4a3f52-r1"
+  }
 }

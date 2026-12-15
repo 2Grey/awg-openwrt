@@ -4,5 +4,10 @@
   "subtarget": "rt288x",
   "pkgarch": "mipsel_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~de56950b9c797340f682d2cdd613abfd-r1"
+  }
 }

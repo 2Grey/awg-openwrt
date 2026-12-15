@@ -4,5 +4,10 @@
   "subtarget": "mips74k",
   "pkgarch": "mipsel_74kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~74ada037c9731fef3c9c46c53a5b552f-r1"
+  }
 }

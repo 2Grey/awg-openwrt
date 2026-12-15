@@ -4,5 +4,10 @@
   "subtarget": "sama7",
   "pkgarch": "arm_cortex-a7_vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~475947cb492fa7304eb108593e2b4310-r1"
+  }
 }

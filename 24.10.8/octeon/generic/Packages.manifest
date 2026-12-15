@@ -21,17 +21,17 @@ Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
  `awg`, a netifd protocol helper, and a re-resolve watchdog script.
 
 Package: kmod-amneziawg
-Version: 6.6.144.3.1.20260906-r1
+Version: 6.6.144.3.1.20261113.02-r2
 Depends: kernel (=6.6.144~9a08f21ec75d5cd80737b59bfb7c1fde-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
 Source: feeds/base/kmod-amneziawg
 SourceName: kmod-amneziawg
 Section: kernel
 SourceDateEpoch: 1784877710
 Architecture: mips64_octeonplus
-Installed-Size: 163840
+Installed-Size: 174080
 Filename: kmod-amneziawg_v24.10.8_mips64_octeonplus_octeon_generic.ipk
-Size: 53883
-SHA256sum: ce1b878081eeeba3e2307190c2b9613440b0326696e0e3a7f6608baffa5830dc
+Size: 53986
+SHA256sum: cad23f487a02b30183c333359dc7b457120e2f7bd96065c9c4232c47c75dec9a
 Description:  AmneziaWG VPN Kernel Module
 
 Package: luci-i18n-amneziawg-ru

@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk](https://2grey.github.io/awg-openwrt/24.10.8/lantiq/xrx200_legacy/kmod-amneziawg_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk](https://2grey.github.io/awg-openwrt/24.10.8/lantiq/xrx200_legacy/luci-i18n-amneziawg-ru_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk)
 - [luci-proto-amneziawg_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk](https://2grey.github.io/awg-openwrt/24.10.8/lantiq/xrx200_legacy/luci-proto-amneziawg_v24.10.8_mips_24kc_lantiq_xrx200_legacy.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.8/lantiq/xrx200_legacy/sha256sums.txt)

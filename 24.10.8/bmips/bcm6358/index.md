@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.8_mips_mips32_bmips_bcm6358.ipk](https://2grey.github.io/awg-openwrt/24.10.8/bmips/bcm6358/kmod-amneziawg_v24.10.8_mips_mips32_bmips_bcm6358.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.8_mips_mips32_bmips_bcm6358.ipk](https://2grey.github.io/awg-openwrt/24.10.8/bmips/bcm6358/luci-i18n-amneziawg-ru_v24.10.8_mips_mips32_bmips_bcm6358.ipk)
 - [luci-proto-amneziawg_v24.10.8_mips_mips32_bmips_bcm6358.ipk](https://2grey.github.io/awg-openwrt/24.10.8/bmips/bcm6358/luci-proto-amneziawg_v24.10.8_mips_mips32_bmips_bcm6358.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.8/bmips/bcm6358/sha256sums.txt)

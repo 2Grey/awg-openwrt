@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "powerpc64_e5500",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~e8209682f5647f3a301dad3fb2c9b9c0-r1"
+  }
 }

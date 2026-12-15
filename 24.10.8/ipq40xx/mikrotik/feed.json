@@ -4,5 +4,10 @@
   "subtarget": "mikrotik",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.144",
+    "package_version": "6.6.144~32963dcb0fd5056d296ed2c170502d50-r1"
+  }
 }
