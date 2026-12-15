@@ -4,5 +4,10 @@
   "subtarget": "cortexa9",
   "pkgarch": "arm_cortex-a9_neon",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~002254f3a4d66cc4ecf01717e3e2e5ad-r1"
+  }
 }

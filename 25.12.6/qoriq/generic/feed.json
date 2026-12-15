@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "powerpc64_e5500",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~8b4cde776085bc5cb3b57b8299282b61-r1"
+  }
 }

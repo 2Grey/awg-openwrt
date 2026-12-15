@@ -4,5 +4,10 @@
   "subtarget": "cortexa72",
   "pkgarch": "aarch64_cortex-a72",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~940a5d70716156e5d6a891077693af5e-r1"
+  }
 }

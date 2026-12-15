@@ -4,5 +4,10 @@
   "subtarget": "64",
   "pkgarch": "x86_64",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~b4125196ecec75391093e1e2edeba490-r1"
+  }
 }

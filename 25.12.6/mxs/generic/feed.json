@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "arm_arm926ej-s",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~340de9edf2046b92814c0978ba2a493c-r1"
+  }
 }

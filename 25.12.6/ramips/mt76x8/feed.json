@@ -4,5 +4,10 @@
   "subtarget": "mt76x8",
   "pkgarch": "mipsel_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~a846a534ded0ac8aee22713ce7931f3e-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "mips74k",
   "pkgarch": "mipsel_74kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~6d34886e03f3b9f6903f83667b8c9746-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "i386_pentium4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~87a1956e9c0e98a41de66ca5d2374ff9-r1"
+  }
 }

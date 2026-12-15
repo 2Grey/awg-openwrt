@@ -4,5 +4,10 @@
   "subtarget": "xway",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~bc067bd07004b05fa3b0e3959570ab7b-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "rtl931x_nand",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~8e48cd939ca4d0fd9437576065cf46b7-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "sama7",
   "pkgarch": "arm_cortex-a7_vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~d64062b46fdc9a4fea442ca416e05528-r1"
+  }
 }

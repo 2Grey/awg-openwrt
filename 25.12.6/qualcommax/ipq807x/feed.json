@@ -4,5 +4,10 @@
   "subtarget": "ipq807x",
   "pkgarch": "aarch64_cortex-a53",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~327ce20fe883782ba8374bd7e0ba8fc0-r1"
+  }
 }

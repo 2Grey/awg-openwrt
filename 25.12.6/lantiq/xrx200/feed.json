@@ -4,5 +4,10 @@
   "subtarget": "xrx200",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~5c65a31299697b7da22bc96909a8a26f-r1"
+  }
 }

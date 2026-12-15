@@ -4,5 +4,10 @@
   "subtarget": "rt3883",
   "pkgarch": "mipsel_74kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.112",
+    "package_version": "6.12.112~380cb1e0309f308bc7235bd6d9d4e737-r1"
+  }
 }
