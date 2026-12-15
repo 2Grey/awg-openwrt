@@ -4,5 +4,10 @@
   "subtarget": "rt305x",
   "pkgarch": "mipsel_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~e2335fdb94e6d4c2fc1046907591a53b-r1"
+  }
 }

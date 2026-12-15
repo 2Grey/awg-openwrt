@@ -4,5 +4,10 @@
   "subtarget": "rtl930x",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~958e53724f35ee7f1537611d1d00ee1b-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "le64",
   "pkgarch": "mips64el_mips64r2",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~64ca72d0270cdfac80df8af935b30a6f-r1"
+  }
 }

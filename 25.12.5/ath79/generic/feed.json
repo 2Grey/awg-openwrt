@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~f58943ca8e5ad0ff489b492a7983a376-r1"
+  }
 }

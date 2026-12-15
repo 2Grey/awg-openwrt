@@ -4,5 +4,10 @@
   "subtarget": "mikrotik",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~1951ed9cd221294b56a47180c29ca5a9-r1"
+  }
 }

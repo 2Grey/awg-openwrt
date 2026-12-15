@@ -1,0 +1,7 @@
+594ae64d1abad8cd898413412dbd06fdb79c90b080d67ec14191cffbec665ab5  amneziawg-tools-3.1.20260812-r1.apk
+ee296326fe6b40bf37ae77a6ede8e5dfec97da22472a54029ea2bd27f37a60d1  feed.json
+dc5f4d214f06b7a9f0f78e7c3380bcd9c13e2fb03a91bdd83aba1a566a8c1e81  index.json
+5dbccca3fe44a49ac681b9b7d99de1a86ee6cee281b8043497871d20462af98e  kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk
+d259a5d6ea67292f26f77de8bb2db17e5da9e4c9e754c0dfb813b7c5a7dd7009  luci-i18n-amneziawg-ru-0.apk
+c552a267cbeda1365209ae95841950b4dad206cf3fe021bfe6914d7069f2a6ef  luci-proto-amneziawg-3.1.1-r2.apk
+86279a6bbcfdcce6be37bc21dbe9f30f94d3147ce284824280883999d495b0c3  packages.adb

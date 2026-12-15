@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "mips64_octeonplus",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~b5df8b65e0d8fb147050cf845f1ec0f9-r1"
+  }
 }

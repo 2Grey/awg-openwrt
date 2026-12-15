@@ -46,6 +46,7 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg-6.12.94.3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/kmod-amneziawg-6.12.94.3.1.20260812-r1.apk)
 - [kmod-amneziawg-6.12.94.3.1.20260828-r1.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/kmod-amneziawg-6.12.94.3.1.20260828-r1.apk)
 - [kmod-amneziawg-6.12.94.3.1.20260906-r1.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/kmod-amneziawg-6.12.94.3.1.20260906-r1.apk)
+- [kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/kmod-amneziawg-6.12.94.3.1.20261113.02-r2.apk)
 - [luci-i18n-amneziawg-ru-0.260807.66358.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/luci-i18n-amneziawg-ru-0.260807.66358.apk)
 - [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/luci-i18n-amneziawg-ru-0.apk)
 - [luci-proto-amneziawg-3.0.0-r1.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/luci-proto-amneziawg-3.0.0-r1.apk)
@@ -53,3 +54,4 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [luci-proto-amneziawg-3.1.1-r1.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/luci-proto-amneziawg-3.1.1-r1.apk)
 - [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/luci-proto-amneziawg-3.1.1-r2.apk)
 - [packages.adb](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.5/ipq40xx/mikrotik/sha256sums.txt)

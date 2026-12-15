@@ -4,5 +4,10 @@
   "subtarget": "rtl839x",
   "pkgarch": "mips_24kc",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~34740c714353a50fb23dde49830e479f-r1"
+  }
 }

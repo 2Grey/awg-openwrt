@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "armeb_xscale",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~31a53bb68c7c2913cb4627a30a41c25d-r1"
+  }
 }

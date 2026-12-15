@@ -4,5 +4,10 @@
   "subtarget": "stm32mp1",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~80366826b50bddb7aecb9e346db558b0-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "bcm6358",
   "pkgarch": "mips_mips32",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.94",
+    "package_version": "6.12.94~54406e90a23c97b043e7d0592ab4bd6d-r1"
+  }
 }
