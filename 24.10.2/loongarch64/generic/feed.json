@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "loongarch64_generic",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.93",
+    "package_version": "6.6.93~ca13fd39c9772180c7e8cf9a44100394-r1"
+  }
 }

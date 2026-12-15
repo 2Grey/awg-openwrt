@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "arm_cortex-a9",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.93",
+    "package_version": "6.6.93~c1def456ca4cecb8fbffdca90c29a9de-r1"
+  }
 }

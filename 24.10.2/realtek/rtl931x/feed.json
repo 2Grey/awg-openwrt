@@ -4,5 +4,10 @@
   "subtarget": "rtl931x",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.93",
+    "package_version": "6.6.93~406368221b49441624b3b5da350405ea-r1"
+  }
 }

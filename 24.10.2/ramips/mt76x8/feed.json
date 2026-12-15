@@ -4,5 +4,10 @@
   "subtarget": "mt76x8",
   "pkgarch": "mipsel_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.93",
+    "package_version": "6.6.93~7b067dbe1210780507b9fd888c130426-r1"
+  }
 }

@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk](https://2grey.github.io/awg-openwrt/24.10.2/qualcommax/ipq807x/kmod-amneziawg_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk](https://2grey.github.io/awg-openwrt/24.10.2/qualcommax/ipq807x/luci-i18n-amneziawg-ru_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk)
 - [luci-proto-amneziawg_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk](https://2grey.github.io/awg-openwrt/24.10.2/qualcommax/ipq807x/luci-proto-amneziawg_v24.10.2_aarch64_cortex-a53_qualcommax_ipq807x.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.2/qualcommax/ipq807x/sha256sums.txt)
