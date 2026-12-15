@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk](https://2grey.github.io/awg-openwrt/24.10.4/layerscape/armv8_64b/kmod-amneziawg_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk](https://2grey.github.io/awg-openwrt/24.10.4/layerscape/armv8_64b/luci-i18n-amneziawg-ru_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk)
 - [luci-proto-amneziawg_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk](https://2grey.github.io/awg-openwrt/24.10.4/layerscape/armv8_64b/luci-proto-amneziawg_v24.10.4_aarch64_generic_layerscape_armv8_64b.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.4/layerscape/armv8_64b/sha256sums.txt)

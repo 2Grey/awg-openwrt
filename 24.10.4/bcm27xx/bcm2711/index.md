@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk](https://2grey.github.io/awg-openwrt/24.10.4/bcm27xx/bcm2711/kmod-amneziawg_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk](https://2grey.github.io/awg-openwrt/24.10.4/bcm27xx/bcm2711/luci-i18n-amneziawg-ru_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk)
 - [luci-proto-amneziawg_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk](https://2grey.github.io/awg-openwrt/24.10.4/bcm27xx/bcm2711/luci-proto-amneziawg_v24.10.4_aarch64_cortex-a72_bcm27xx_bcm2711.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.4/bcm27xx/bcm2711/sha256sums.txt)

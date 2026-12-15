@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk](https://2grey.github.io/awg-openwrt/24.10.4/imx/cortexa53/kmod-amneziawg_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk](https://2grey.github.io/awg-openwrt/24.10.4/imx/cortexa53/luci-i18n-amneziawg-ru_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk)
 - [luci-proto-amneziawg_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk](https://2grey.github.io/awg-openwrt/24.10.4/imx/cortexa53/luci-proto-amneziawg_v24.10.4_aarch64_cortex-a53_imx_cortexa53.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.4/imx/cortexa53/sha256sums.txt)

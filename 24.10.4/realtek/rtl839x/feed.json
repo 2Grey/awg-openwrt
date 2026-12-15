@@ -4,5 +4,10 @@
   "subtarget": "rtl839x",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~cda16c4eff198b2220920a1c54d888fc-r1"
+  }
 }

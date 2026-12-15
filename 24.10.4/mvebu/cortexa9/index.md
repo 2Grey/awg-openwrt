@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk](https://2grey.github.io/awg-openwrt/24.10.4/mvebu/cortexa9/kmod-amneziawg_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk](https://2grey.github.io/awg-openwrt/24.10.4/mvebu/cortexa9/luci-i18n-amneziawg-ru_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk)
 - [luci-proto-amneziawg_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk](https://2grey.github.io/awg-openwrt/24.10.4/mvebu/cortexa9/luci-proto-amneziawg_v24.10.4_arm_cortex-a9_vfpv3-d16_mvebu_cortexa9.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.4/mvebu/cortexa9/sha256sums.txt)

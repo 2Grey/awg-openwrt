@@ -4,5 +4,10 @@
   "subtarget": "rtl838x",
   "pkgarch": "mips_4kec",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~f575b32435b4cab24a3b0ee85f58156b-r1"
+  }
 }

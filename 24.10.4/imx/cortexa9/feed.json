@@ -4,5 +4,10 @@
   "subtarget": "cortexa9",
   "pkgarch": "arm_cortex-a9_neon",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~961bf82a7812fb07abf9396887324ed0-r1"
+  }
 }

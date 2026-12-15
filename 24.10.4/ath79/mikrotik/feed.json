@@ -4,5 +4,10 @@
   "subtarget": "mikrotik",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~619d409c5191b15faef17b5691c00562-r1"
+  }
 }

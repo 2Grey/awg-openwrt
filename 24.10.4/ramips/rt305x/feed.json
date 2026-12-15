@@ -4,5 +4,10 @@
   "subtarget": "rt305x",
   "pkgarch": "mipsel_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~c4d34088f2f582adb9e08c84e2216d82-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "riscv64_riscv64",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~57bd287ee156dfafe277d967506ae2af-r1"
+  }
 }

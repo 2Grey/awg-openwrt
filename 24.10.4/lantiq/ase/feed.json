@@ -4,5 +4,10 @@
   "subtarget": "ase",
   "pkgarch": "mips_mips32",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.110",
+    "package_version": "6.6.110~8196abc7731126bcb4ccef02b8e16c37-r1"
+  }
 }

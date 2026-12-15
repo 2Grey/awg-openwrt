@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk](https://2grey.github.io/awg-openwrt/24.10.4/ipq806x/chromium/kmod-amneziawg_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk](https://2grey.github.io/awg-openwrt/24.10.4/ipq806x/chromium/luci-i18n-amneziawg-ru_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk)
 - [luci-proto-amneziawg_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk](https://2grey.github.io/awg-openwrt/24.10.4/ipq806x/chromium/luci-proto-amneziawg_v24.10.4_arm_cortex-a15_neon-vfpv4_ipq806x_chromium.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.4/ipq806x/chromium/sha256sums.txt)
