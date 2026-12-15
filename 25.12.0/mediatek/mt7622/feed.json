@@ -4,5 +4,10 @@
   "subtarget": "mt7622",
   "pkgarch": "aarch64_cortex-a53",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.71",
+    "package_version": "6.12.71~2e14cd580d013ab4e512592b79bf44ae-r1"
+  }
 }

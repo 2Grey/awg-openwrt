@@ -4,5 +4,10 @@
   "subtarget": "legacy",
   "pkgarch": "i386_pentium-mmx",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.71",
+    "package_version": "6.12.71~049ccba6019418ee100074881af2a2a3-r1"
+  }
 }

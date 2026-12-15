@@ -47,6 +47,7 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg-6.12.71.3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/kmod-amneziawg-6.12.71.3.1.20260812-r1.apk)
 - [kmod-amneziawg-6.12.71.3.1.20260828-r1.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/kmod-amneziawg-6.12.71.3.1.20260828-r1.apk)
 - [kmod-amneziawg-6.12.71.3.1.20260906-r1.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/kmod-amneziawg-6.12.71.3.1.20260906-r1.apk)
+- [kmod-amneziawg-6.12.71.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/kmod-amneziawg-6.12.71.3.1.20261113.02-r2.apk)
 - [kmod-amneziawg_v25.12.0_mips_24kc_realtek_rtl838x.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/kmod-amneziawg_v25.12.0_mips_24kc_realtek_rtl838x.apk)
 - [luci-i18n-amneziawg-ru-0.260808.43311.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/luci-i18n-amneziawg-ru-0.260808.43311.apk)
 - [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/luci-i18n-amneziawg-ru-0.apk)
@@ -57,3 +58,4 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/luci-proto-amneziawg-3.1.1-r2.apk)
 - [luci-proto-amneziawg_v25.12.0_mips_24kc_realtek_rtl838x.apk](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/luci-proto-amneziawg_v25.12.0_mips_24kc_realtek_rtl838x.apk)
 - [packages.adb](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.0/realtek/rtl838x/sha256sums.txt)

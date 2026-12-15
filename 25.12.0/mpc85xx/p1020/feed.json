@@ -4,5 +4,10 @@
   "subtarget": "p1020",
   "pkgarch": "powerpc_8548",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.71",
+    "package_version": "6.12.71~89e45ddc8000b3e01204309590fc9884-r1"
+  }
 }

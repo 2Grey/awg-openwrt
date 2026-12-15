@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "loongarch64_generic",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.71",
+    "package_version": "6.12.71~29be1bdc422f35bfa5f9b7b0fe4a7334-r1"
+  }
 }
