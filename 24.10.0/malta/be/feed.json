@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "malta",
+  "subtarget": "be",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~3861744b2e3ebd013c6ef1d6a7fe8c29-r1"
+  }
+}

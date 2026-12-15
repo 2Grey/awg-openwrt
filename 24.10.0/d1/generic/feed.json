@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "d1",
+  "subtarget": "generic",
+  "pkgarch": "riscv64_riscv64",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~06fe9f5f2c1ce4490017fcc6d8f2e251-r1"
+  }
+}

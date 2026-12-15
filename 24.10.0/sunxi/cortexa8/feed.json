@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "sunxi",
+  "subtarget": "cortexa8",
+  "pkgarch": "arm_cortex-a8_vfpv3",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~7ed43e43bad0e1f98df18204184a338d-r1"
+  }
+}

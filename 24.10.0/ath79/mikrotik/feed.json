@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "ath79",
+  "subtarget": "mikrotik",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~d91b288d47b37bad205c4efbc1a06f0b-r1"
+  }
+}

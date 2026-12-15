@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "malta",
+  "subtarget": "le64",
+  "pkgarch": "mips64el_mips64r2",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~2cd697bf552182615277831d7649ccb8-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "ath79",
+  "subtarget": "nand",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~20c388bda6c8b3c1a8b5ca7d00d2377d-r1"
+  }
+}

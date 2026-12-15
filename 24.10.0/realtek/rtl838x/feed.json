@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "realtek",
+  "subtarget": "rtl838x",
+  "pkgarch": "mips_4kec",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~dc97409ccc23bcf48096a39de36d3d30-r1"
+  }
+}

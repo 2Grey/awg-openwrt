@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "mediatek",
+  "subtarget": "mt7629",
+  "pkgarch": "arm_cortex-a7",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~32b57a92fded2c1edae7a0156988237a-r1"
+  }
+}

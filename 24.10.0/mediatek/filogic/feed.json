@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "mediatek",
+  "subtarget": "filogic",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~d649d775435da5a8637f7a955a80d331-r1"
+  }
+}

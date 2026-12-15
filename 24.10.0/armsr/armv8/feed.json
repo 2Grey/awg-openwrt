@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "armsr",
+  "subtarget": "armv8",
+  "pkgarch": "aarch64_generic",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~5f0e657555378f3e0673e256ddb6fb86-r1"
+  }
+}

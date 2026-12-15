@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "zynq",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9_neon",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~cdfb8516f5718d65cba077d8e2b27eda-r1"
+  }
+}

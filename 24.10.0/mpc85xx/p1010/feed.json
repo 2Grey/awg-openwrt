@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "mpc85xx",
+  "subtarget": "p1010",
+  "pkgarch": "powerpc_8548",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~9ef2b14a9d39213839ea1530a0d90a7b-r1"
+  }
+}

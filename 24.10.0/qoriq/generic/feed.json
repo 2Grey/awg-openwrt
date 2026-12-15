@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "qoriq",
+  "subtarget": "generic",
+  "pkgarch": "powerpc64_e5500",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~91e780456faf131ddef7c21e1e4e8065-r1"
+  }
+}

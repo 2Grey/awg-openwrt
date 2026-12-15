@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "sunxi",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~5f8be7ef6c7325cf7c696c3a25323e94-r1"
+  }
+}

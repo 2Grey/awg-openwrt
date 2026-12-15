@@ -1,0 +1,68 @@
+Package: amneziawg-tools
+Version: 3.1.20260812-r1
+Depends: libc, ip, ip, kmod-amneziawg
+Source: feeds/base/amneziawg-tools
+SourceName: amneziawg-tools
+License: GPL-2.0
+LicenseFiles: COPYING
+Section: net
+SourceDateEpoch: 1738624177
+URL: https://amnezia.org/
+Maintainer: Amnezia Admin <admin@amnezia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 92160
+Filename: amneziawg-tools_v24.10.0_aarch64_cortex-a53_bcm4908_generic.ipk
+Size: 35612
+SHA256sum: a2f1eb36a428dbd8effbc4433d13f5a616973667622bdbdac1a25c51bfde297a
+Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
+ high privacy requirements.
+ 
+ This package provides the userspace control program for AmneziaWG,
+ `awg`, a netifd protocol helper, and a re-resolve watchdog script.
+
+Package: kmod-amneziawg
+Version: 6.6.73.3.1.20261113.02-r2
+Depends: kernel (=6.6.73~7787447eb5c5d649a850508082245536-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
+Source: feeds/base/kmod-amneziawg
+SourceName: kmod-amneziawg
+Section: kernel
+SourceDateEpoch: 1738624177
+Architecture: aarch64_cortex-a53
+Installed-Size: 122880
+Filename: kmod-amneziawg_v24.10.0_aarch64_cortex-a53_bcm4908_generic.ipk
+Size: 42655
+SHA256sum: ba70bac152fca9c1a6dcc0d349d7242b9bdbbaa5a5234e5b13351ff7c6a47ca7
+Description:  AmneziaWG VPN Kernel Module
+
+Package: luci-i18n-amneziawg-ru
+Version: 0
+Depends: libc, luci-proto-amneziawg
+Source: feeds/base/luci-proto-amneziawg
+SourceName: luci-proto-amneziawg
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1738624177
+Architecture: all
+Installed-Size: 30720
+Filename: luci-i18n-amneziawg-ru_v24.10.0_aarch64_cortex-a53_bcm4908_generic.ipk
+Size: 6007
+SHA256sum: 4101c104245bd474601b4bdef71089dc2ce64968a3017337e2740b2589f9d641
+Description:  Translation for luci-proto-amneziawg - Русский (Russian)
+
+Package: luci-proto-amneziawg
+Version: 3.1.1-r2
+Depends: libc, amneziawg-tools, ucode, luci-lib-uqr, resolveip
+Source: feeds/base/luci-proto-amneziawg
+SourceName: luci-proto-amneziawg
+License: Apache-2.0
+Section: luci
+SourceDateEpoch: 1738624177
+URL: https://github.com/openwrt/luci
+Maintainer: OpenWrt LuCI community
+Architecture: all
+Installed-Size: 133120
+Filename: luci-proto-amneziawg_v24.10.0_aarch64_cortex-a53_bcm4908_generic.ipk
+Size: 36809
+SHA256sum: 4ff22d9149bebd212bfd4a2f4effc584f901a025f685616e14e59fad12b89e97
+Description:  Provides support and Web UI for AmneziaWG VPN
+

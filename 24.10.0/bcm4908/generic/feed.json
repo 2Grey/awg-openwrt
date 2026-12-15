@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "bcm4908",
+  "subtarget": "generic",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~7787447eb5c5d649a850508082245536-r1"
+  }
+}

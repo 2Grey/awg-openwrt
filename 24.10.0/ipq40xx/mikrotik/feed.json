@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "ipq40xx",
+  "subtarget": "mikrotik",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~52df30f2d262b6dc1a85ff7bbe197cc7-r1"
+  }
+}

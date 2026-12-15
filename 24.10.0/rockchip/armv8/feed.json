@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "rockchip",
+  "subtarget": "armv8",
+  "pkgarch": "aarch64_generic",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~f35e93bc2c89b98d107e57cdea041972-r1"
+  }
+}

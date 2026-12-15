@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "ramips",
+  "subtarget": "mt76x8",
+  "pkgarch": "mipsel_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~a699355bfe87b511dbcd15705a85e6b2-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "mvebu",
+  "subtarget": "cortexa9",
+  "pkgarch": "arm_cortex-a9_vfpv3-d16",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~b4e6dc3c3253bf5b438f90392080acc3-r1"
+  }
+}

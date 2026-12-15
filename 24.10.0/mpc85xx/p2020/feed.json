@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "mpc85xx",
+  "subtarget": "p2020",
+  "pkgarch": "powerpc_8548",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~71d56ae07393cb945447ff3b94b88d76-r1"
+  }
+}

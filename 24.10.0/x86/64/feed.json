@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "x86",
+  "subtarget": "64",
+  "pkgarch": "x86_64",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~a21259e4f338051d27a6443a3a7f7f1f-r1"
+  }
+}

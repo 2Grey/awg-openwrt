@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "qualcommax",
+  "subtarget": "ipq807x",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~fe73d0be6a246a6dcf1bbde8cd8b0d43-r1"
+  }
+}

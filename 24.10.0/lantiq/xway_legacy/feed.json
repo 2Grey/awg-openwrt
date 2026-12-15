@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "lantiq",
+  "subtarget": "xway_legacy",
+  "pkgarch": "mips_24kc",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~12585cdedbce8c51b3f1e0cdfffc2ea1-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "tegra",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9_vfpv3-d16",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~692b89225d6af87b179229b90b7487e1-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "at91",
+  "subtarget": "sama5",
+  "pkgarch": "arm_cortex-a5_vfpv4",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~62c2238e2da42b6e564c11c7222f2828-r1"
+  }
+}

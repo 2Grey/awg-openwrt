@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "imx",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~245f1814d3ed4ba4980058d4ce58cf8d-r1"
+  }
+}

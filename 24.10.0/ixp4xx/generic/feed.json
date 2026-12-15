@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "ixp4xx",
+  "subtarget": "generic",
+  "pkgarch": "armeb_xscale",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~71a71af979d27c3542b8dae61b1f5901-r1"
+  }
+}

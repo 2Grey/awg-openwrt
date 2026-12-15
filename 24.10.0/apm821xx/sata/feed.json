@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "apm821xx",
+  "subtarget": "sata",
+  "pkgarch": "powerpc_464fp",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~771f7f8ab4de1f90eb54ceb2e5a74175-r1"
+  }
+}

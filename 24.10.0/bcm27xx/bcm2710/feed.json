@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "bcm27xx",
+  "subtarget": "bcm2710",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~4958e02185e8afc345ef3b9d1cf14689-r1"
+  }
+}

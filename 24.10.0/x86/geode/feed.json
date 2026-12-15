@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "x86",
+  "subtarget": "geode",
+  "pkgarch": "i386_pentium-mmx",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~71d9cace212a1ccfe5cf8232a9309ce4-r1"
+  }
+}

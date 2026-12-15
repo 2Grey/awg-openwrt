@@ -1,0 +1,13 @@
+{
+  "version": "24.10.0",
+  "target": "bcm47xx",
+  "subtarget": "generic",
+  "pkgarch": "mipsel_mips32",
+  "format": "ipk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.73",
+    "package_version": "6.6.73~0cf2e4a4c912fb9344b9ede6461894fa-r1"
+  }
+}
