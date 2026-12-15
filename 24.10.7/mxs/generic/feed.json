@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "arm_arm926ej-s",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~8b0e658169620f9c627666eee48e647f-r1"
+  }
 }

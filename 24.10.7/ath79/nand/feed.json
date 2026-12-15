@@ -4,5 +4,10 @@
   "subtarget": "nand",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~cbfde265d6ac332177357f323e1bd7b6-r1"
+  }
 }

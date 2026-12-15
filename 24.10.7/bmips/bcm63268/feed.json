@@ -4,5 +4,10 @@
   "subtarget": "bcm63268",
   "pkgarch": "mips_mips32",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~71fd8dffac7aa0ada55b231bbc22d114-r1"
+  }
 }

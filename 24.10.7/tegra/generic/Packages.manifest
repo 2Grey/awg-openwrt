@@ -21,7 +21,7 @@ Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
  `awg`, a netifd protocol helper, and a re-resolve watchdog script.
 
 Package: kmod-amneziawg
-Version: 6.6.141.3.1.20260906-r1
+Version: 6.6.141.3.1.20261113.02-r2
 Depends: kernel (=6.6.141~7add5ceadf010811191af5767c946023-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
 Source: feeds/base/kmod-amneziawg
 SourceName: kmod-amneziawg
@@ -30,8 +30,8 @@ SourceDateEpoch: 1779897308
 Architecture: arm_cortex-a9_vfpv3-d16
 Installed-Size: 102400
 Filename: kmod-amneziawg_v24.10.7_arm_cortex-a9_vfpv3-d16_tegra_generic.ipk
-Size: 43772
-SHA256sum: 75c7aafc452ebab4420c3428d3fc3f6840b74da56aaafa21d1297f7266dcec9f
+Size: 43824
+SHA256sum: 7b0cbc214dd33fac0be972016e44b33af1725b43fcd4b605fe09ad399a114cd0
 Description:  AmneziaWG VPN Kernel Module
 
 Package: luci-i18n-amneziawg-ru
@@ -43,14 +43,14 @@ License: Apache-2.0
 Section: luci
 SourceDateEpoch: 1779897308
 Architecture: all
-Installed-Size: 20480
+Installed-Size: 30720
 Filename: luci-i18n-amneziawg-ru_v24.10.7_arm_cortex-a9_vfpv3-d16_tegra_generic.ipk
-Size: 5551
-SHA256sum: 322c4ef284042ba523942954dd810ee0607552ec68f3b93c0e7cf05358158086
+Size: 6014
+SHA256sum: e96698a6d140cca9076d19c2efa44b5614e3b87d3ec01268f19314262246afbb
 Description:  Translation for luci-proto-amneziawg - Русский (Russian)
 
 Package: luci-proto-amneziawg
-Version: 3.1.1-r1
+Version: 3.1.1-r2
 Depends: libc, amneziawg-tools, ucode, luci-lib-uqr, resolveip
 Source: feeds/base/luci-proto-amneziawg
 SourceName: luci-proto-amneziawg
@@ -60,9 +60,9 @@ SourceDateEpoch: 1779897308
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 122880
+Installed-Size: 133120
 Filename: luci-proto-amneziawg_v24.10.7_arm_cortex-a9_vfpv3-d16_tegra_generic.ipk
-Size: 34334
-SHA256sum: 87faa541afd66caec14f16da3d6277953d719abd857b95d4903a52aca548181a
+Size: 36814
+SHA256sum: 4b41bd20843e95266bff36d8f5c2d03499ea496b4ee4528e8b16dd151a50cd69
 Description:  Provides support and Web UI for AmneziaWG VPN
 

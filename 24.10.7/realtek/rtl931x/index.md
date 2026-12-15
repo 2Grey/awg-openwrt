@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.7_mips_24kc_realtek_rtl931x.ipk](https://2grey.github.io/awg-openwrt/24.10.7/realtek/rtl931x/kmod-amneziawg_v24.10.7_mips_24kc_realtek_rtl931x.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.7_mips_24kc_realtek_rtl931x.ipk](https://2grey.github.io/awg-openwrt/24.10.7/realtek/rtl931x/luci-i18n-amneziawg-ru_v24.10.7_mips_24kc_realtek_rtl931x.ipk)
 - [luci-proto-amneziawg_v24.10.7_mips_24kc_realtek_rtl931x.ipk](https://2grey.github.io/awg-openwrt/24.10.7/realtek/rtl931x/luci-proto-amneziawg_v24.10.7_mips_24kc_realtek_rtl931x.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.7/realtek/rtl931x/sha256sums.txt)

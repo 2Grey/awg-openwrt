@@ -4,5 +4,10 @@
   "subtarget": "xway",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~7f78c00f5e7d4915af83afc3ed47b22e-r1"
+  }
 }

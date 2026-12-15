@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.7/sifiveu/generic/kmod-amneziawg_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.7/sifiveu/generic/luci-i18n-amneziawg-ru_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk)
 - [luci-proto-amneziawg_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.7/sifiveu/generic/luci-proto-amneziawg_v24.10.7_riscv64_riscv64_sifiveu_generic.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.7/sifiveu/generic/sha256sums.txt)

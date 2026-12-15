@@ -4,5 +4,10 @@
   "subtarget": "ipq807x",
   "pkgarch": "aarch64_cortex-a53",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~45c74d1430711f6eea4da756da9e29e4-r1"
+  }
 }

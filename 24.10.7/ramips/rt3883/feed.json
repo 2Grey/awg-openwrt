@@ -4,5 +4,10 @@
   "subtarget": "rt3883",
   "pkgarch": "mipsel_74kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~737ceaf10efa9e36f6388763ef377955-r1"
+  }
 }

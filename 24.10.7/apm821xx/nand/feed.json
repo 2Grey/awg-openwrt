@@ -4,5 +4,10 @@
   "subtarget": "nand",
   "pkgarch": "powerpc_464fp",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~6faca8e76462f0bb03146f2afd3eed72-r1"
+  }
 }

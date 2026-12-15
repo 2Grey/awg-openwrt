@@ -4,5 +4,10 @@
   "subtarget": "mt7629",
   "pkgarch": "arm_cortex-a7",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.141",
+    "package_version": "6.6.141~faaad60b727e8f092a32ea796bc9507e-r1"
+  }
 }

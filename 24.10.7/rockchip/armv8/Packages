@@ -16,14 +16,14 @@ Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
  `awg`, a netifd protocol helper, and a re-resolve watchdog script.
 
 Package: kmod-amneziawg
-Version: 6.6.141.3.1.20260906-r1
+Version: 6.6.141.3.1.20261113.02-r2
 Depends: kernel (=6.6.141~77d4782035a23e6f19f9c4751451b4e3-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
 Section: kernel
 Architecture: aarch64_generic
 Installed-Size: 122880
 Filename: kmod-amneziawg_v24.10.7_aarch64_generic_rockchip_armv8.ipk
-Size: 42798
-SHA256sum: 5b6297c695020d9fe8561c93954e1d4daa397b92c4f1e29ac7898dea5d7faeac
+Size: 42777
+SHA256sum: 6ee407dac4f1101c22189738e5d6a7c9664918054cb911c61e5811f977977f4d
 Description:  AmneziaWG VPN Kernel Module
 
 Package: luci-i18n-amneziawg-ru
@@ -32,22 +32,22 @@ Depends: libc, luci-proto-amneziawg
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 20480
+Installed-Size: 30720
 Filename: luci-i18n-amneziawg-ru_v24.10.7_aarch64_generic_rockchip_armv8.ipk
-Size: 5551
-SHA256sum: 322c4ef284042ba523942954dd810ee0607552ec68f3b93c0e7cf05358158086
+Size: 6014
+SHA256sum: e96698a6d140cca9076d19c2efa44b5614e3b87d3ec01268f19314262246afbb
 Description:  Translation for luci-proto-amneziawg - Русский (Russian)
 
 Package: luci-proto-amneziawg
-Version: 3.1.1-r1
+Version: 3.1.1-r2
 Depends: libc, amneziawg-tools, ucode, luci-lib-uqr, resolveip
 License: Apache-2.0
 Section: luci
 URL: https://github.com/openwrt/luci
 Architecture: all
-Installed-Size: 122880
+Installed-Size: 133120
 Filename: luci-proto-amneziawg_v24.10.7_aarch64_generic_rockchip_armv8.ipk
-Size: 34334
-SHA256sum: 87faa541afd66caec14f16da3d6277953d719abd857b95d4903a52aca548181a
+Size: 36814
+SHA256sum: 4b41bd20843e95266bff36d8f5c2d03499ea496b4ee4528e8b16dd151a50cd69
 Description:  Provides support and Web UI for AmneziaWG VPN
 

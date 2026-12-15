@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk](https://2grey.github.io/awg-openwrt/24.10.7/ipq40xx/mikrotik/kmod-amneziawg_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk](https://2grey.github.io/awg-openwrt/24.10.7/ipq40xx/mikrotik/luci-i18n-amneziawg-ru_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk)
 - [luci-proto-amneziawg_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk](https://2grey.github.io/awg-openwrt/24.10.7/ipq40xx/mikrotik/luci-proto-amneziawg_v24.10.7_arm_cortex-a7_neon-vfpv4_ipq40xx_mikrotik.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.7/ipq40xx/mikrotik/sha256sums.txt)
