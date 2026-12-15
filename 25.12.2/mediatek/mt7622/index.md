@@ -47,6 +47,7 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg-6.12.74.3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/kmod-amneziawg-6.12.74.3.1.20260812-r1.apk)
 - [kmod-amneziawg-6.12.74.3.1.20260828-r1.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/kmod-amneziawg-6.12.74.3.1.20260828-r1.apk)
 - [kmod-amneziawg-6.12.74.3.1.20260906-r1.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/kmod-amneziawg-6.12.74.3.1.20260906-r1.apk)
+- [kmod-amneziawg-6.12.74.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/kmod-amneziawg-6.12.74.3.1.20261113.02-r2.apk)
 - [kmod-amneziawg_v25.12.2_aarch64_cortex-a53_mediatek_mt7622.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/kmod-amneziawg_v25.12.2_aarch64_cortex-a53_mediatek_mt7622.apk)
 - [luci-i18n-amneziawg-ru-0.260808.27680.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/luci-i18n-amneziawg-ru-0.260808.27680.apk)
 - [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/luci-i18n-amneziawg-ru-0.apk)
@@ -57,3 +58,4 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/luci-proto-amneziawg-3.1.1-r2.apk)
 - [luci-proto-amneziawg_v25.12.2_aarch64_cortex-a53_mediatek_mt7622.apk](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/luci-proto-amneziawg_v25.12.2_aarch64_cortex-a53_mediatek_mt7622.apk)
 - [packages.adb](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.2/mediatek/mt7622/sha256sums.txt)

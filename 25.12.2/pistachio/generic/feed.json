@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "mipsel_24kc_24kf",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~29ad19869494cc5e7f255e4344411492-r1"
+  }
 }

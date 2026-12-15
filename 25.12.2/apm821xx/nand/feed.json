@@ -4,5 +4,10 @@
   "subtarget": "nand",
   "pkgarch": "powerpc_464fp",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.74",
+    "package_version": "6.12.74~42f780e0ebec7e9f795390c3f824f224-r1"
+  }
 }
