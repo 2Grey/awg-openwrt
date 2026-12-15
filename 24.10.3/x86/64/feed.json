@@ -4,5 +4,10 @@
   "subtarget": "64",
   "pkgarch": "x86_64",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.104",
+    "package_version": "6.6.104~3505295dd1edf1c0eda57c9ce372bf57-r1"
+  }
 }

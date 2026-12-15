@@ -4,5 +4,10 @@
   "subtarget": "geode",
   "pkgarch": "i386_pentium-mmx",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.104",
+    "package_version": "6.6.104~a48a8fb320b44aa010122c33b4b979e8-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "stm32mp1",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.104",
+    "package_version": "6.6.104~18ea89e47cd8c57107566c48ef5353e9-r1"
+  }
 }

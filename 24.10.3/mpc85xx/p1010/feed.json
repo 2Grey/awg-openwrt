@@ -4,5 +4,10 @@
   "subtarget": "p1010",
   "pkgarch": "powerpc_8548",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.104",
+    "package_version": "6.6.104~9f271290de038dd4d106ef2780425d84-r1"
+  }
 }

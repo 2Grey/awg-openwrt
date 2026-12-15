@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk](https://2grey.github.io/awg-openwrt/24.10.3/mediatek/mt7623/kmod-amneziawg_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk](https://2grey.github.io/awg-openwrt/24.10.3/mediatek/mt7623/luci-i18n-amneziawg-ru_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk)
 - [luci-proto-amneziawg_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk](https://2grey.github.io/awg-openwrt/24.10.3/mediatek/mt7623/luci-proto-amneziawg_v24.10.3_arm_cortex-a7_neon-vfpv4_mediatek_mt7623.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.3/mediatek/mt7623/sha256sums.txt)

@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "mipsel_mips32",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.104",
+    "package_version": "6.6.104~5637406fe5d40034841e93a54b3daf08-r1"
+  }
 }

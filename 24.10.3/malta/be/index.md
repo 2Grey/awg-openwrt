@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.3_mips_24kc_malta_be.ipk](https://2grey.github.io/awg-openwrt/24.10.3/malta/be/kmod-amneziawg_v24.10.3_mips_24kc_malta_be.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.3_mips_24kc_malta_be.ipk](https://2grey.github.io/awg-openwrt/24.10.3/malta/be/luci-i18n-amneziawg-ru_v24.10.3_mips_24kc_malta_be.ipk)
 - [luci-proto-amneziawg_v24.10.3_mips_24kc_malta_be.ipk](https://2grey.github.io/awg-openwrt/24.10.3/malta/be/luci-proto-amneziawg_v24.10.3_mips_24kc_malta_be.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.3/malta/be/sha256sums.txt)
