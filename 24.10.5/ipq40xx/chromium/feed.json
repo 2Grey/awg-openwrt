@@ -4,5 +4,10 @@
   "subtarget": "chromium",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~fb8e43b34e5da15461f8d2538badb1d4-r1"
+  }
 }

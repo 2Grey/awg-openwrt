@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk](https://2grey.github.io/awg-openwrt/24.10.5/mpc85xx/p1020/kmod-amneziawg_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk](https://2grey.github.io/awg-openwrt/24.10.5/mpc85xx/p1020/luci-i18n-amneziawg-ru_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk)
 - [luci-proto-amneziawg_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk](https://2grey.github.io/awg-openwrt/24.10.5/mpc85xx/p1020/luci-proto-amneziawg_v24.10.5_powerpc_8548_mpc85xx_p1020.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.5/mpc85xx/p1020/sha256sums.txt)

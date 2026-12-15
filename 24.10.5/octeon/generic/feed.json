@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "mips64_octeonplus",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~0b0ef315bbe8dc6a2d0ed22e9254ee4f-r1"
+  }
 }

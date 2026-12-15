@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "i386_pentium4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~94a7ed88e7ec3bf1233d84ad19660709-r1"
+  }
 }

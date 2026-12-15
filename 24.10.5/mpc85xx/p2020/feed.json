@@ -4,5 +4,10 @@
   "subtarget": "p2020",
   "pkgarch": "powerpc_8548",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~0d1b4a42d03a067172400fbc263ed7d0-r1"
+  }
 }

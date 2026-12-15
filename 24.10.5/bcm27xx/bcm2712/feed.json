@@ -4,5 +4,10 @@
   "subtarget": "bcm2712",
   "pkgarch": "aarch64_cortex-a76",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~fea92848c8c075dc0d6dd2ea7666a1d6-r1"
+  }
 }

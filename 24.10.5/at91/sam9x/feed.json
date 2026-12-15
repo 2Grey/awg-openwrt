@@ -4,5 +4,10 @@
   "subtarget": "sam9x",
   "pkgarch": "arm_arm926ej-s",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.119",
+    "package_version": "6.6.119~fe978e78e11c781a4dd20d3c3f5672f0-r1"
+  }
 }

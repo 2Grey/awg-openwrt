@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk](https://2grey.github.io/awg-openwrt/24.10.5/sunxi/cortexa7/kmod-amneziawg_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk](https://2grey.github.io/awg-openwrt/24.10.5/sunxi/cortexa7/luci-i18n-amneziawg-ru_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk)
 - [luci-proto-amneziawg_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk](https://2grey.github.io/awg-openwrt/24.10.5/sunxi/cortexa7/luci-proto-amneziawg_v24.10.5_arm_cortex-a7_neon-vfpv4_sunxi_cortexa7.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.5/sunxi/cortexa7/sha256sums.txt)

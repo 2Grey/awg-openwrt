@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.5_mips_24kc_ath79_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.5/ath79/nand/kmod-amneziawg_v24.10.5_mips_24kc_ath79_nand.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.5_mips_24kc_ath79_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.5/ath79/nand/luci-i18n-amneziawg-ru_v24.10.5_mips_24kc_ath79_nand.ipk)
 - [luci-proto-amneziawg_v24.10.5_mips_24kc_ath79_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.5/ath79/nand/luci-proto-amneziawg_v24.10.5_mips_24kc_ath79_nand.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.5/ath79/nand/sha256sums.txt)

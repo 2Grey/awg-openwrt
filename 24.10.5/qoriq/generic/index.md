@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.5_powerpc64_e5500_qoriq_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.5/qoriq/generic/kmod-amneziawg_v24.10.5_powerpc64_e5500_qoriq_generic.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.5_powerpc64_e5500_qoriq_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.5/qoriq/generic/luci-i18n-amneziawg-ru_v24.10.5_powerpc64_e5500_qoriq_generic.ipk)
 - [luci-proto-amneziawg_v24.10.5_powerpc64_e5500_qoriq_generic.ipk](https://2grey.github.io/awg-openwrt/24.10.5/qoriq/generic/luci-proto-amneziawg_v24.10.5_powerpc64_e5500_qoriq_generic.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.5/qoriq/generic/sha256sums.txt)
