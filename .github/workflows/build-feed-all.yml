@@ -1,0 +1,55 @@
+name: Build OpenWrt Feed (By Series)
+run-name: "Build feed for OpenWrt ${{ inputs.series }}.x"
+
+on:
+  workflow_dispatch:
+    inputs:
+      series:
+        description: 'OpenWrt release series'
+        required: true
+        type: choice
+        options:
+          - '25.12'
+          - '24.10'
+      targets:
+        description: 'Targets (comma-separated, leave both filters empty for all platforms)'
+        type: string
+      subtargets:
+        description: 'Subtargets (comma-separated, required when filtering targets)'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-openwrt-feed-series-${{ inputs.series }}
+  cancel-in-progress: false
+
+jobs:
+  versions:
+    uses: ./.github/workflows/list-openwrt-versions.yml
+    with:
+      series: ${{ inputs.series }}
+      targets: ${{ inputs.targets }}
+      subtargets: ${{ inputs.subtargets }}
+
+  build:
+    name: OpenWrt ${{ matrix.version }}
+    needs: versions
+    permissions:
+      contents: write
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        version: ${{ fromJSON(needs.versions.outputs.versions) }}
+    uses: ./.github/workflows/build-feed.yml
+    with:
+      version: ${{ matrix.version }}
+      targets: ${{ inputs.targets }}
+      subtargets: ${{ inputs.subtargets }}
+    secrets:
+      AWG_FEED_APK_PRIVATE_KEY: ${{ secrets.AWG_FEED_APK_PRIVATE_KEY }}
+      AWG_FEED_APK_PUBLIC_KEY: ${{ secrets.AWG_FEED_APK_PUBLIC_KEY }}
+      AWG_FEED_USIGN_PRIVATE_KEY: ${{ secrets.AWG_FEED_USIGN_PRIVATE_KEY }}
+      AWG_FEED_USIGN_PUBLIC_KEY: ${{ secrets.AWG_FEED_USIGN_PUBLIC_KEY }}

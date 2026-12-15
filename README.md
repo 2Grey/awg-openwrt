@@ -36,6 +36,8 @@ AWG 3.0, если оба новых параметра отсутствуют и
 
 В репозитории также публикуется полнофункциональный [репозиторий пакетов OpenWrt](https://2grey.github.io/awg-openwrt/), включающий подписанные репозитории IPK для OpenWrt 24.x и подписанные репозитории APK для OpenWrt 25.x и более поздних версий.
 
+Чтобы обновить feed из готовых пакетов GitHub Releases, откройте **Actions → Build OpenWrt Feed (By Series) → Run workflow** и выберите `25.12` или `24.10`. Оставьте `targets` и `subtargets` пустыми для всех платформ или укажите оба фильтра. Для одной версии используйте **Build OpenWrt Feed**. [Подробнее о публикации](docs/custom-feed.md#публикация-feed).
+
 [Как обновить OpenWrt 24.10 или 25.12 через наш ASU](docs/attended-sysupgrade.md)
 
 ## Установка

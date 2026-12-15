@@ -27,36 +27,11 @@ concurrency:
 
 jobs:
   versions:
-    runs-on: ubuntu-latest
-    outputs:
-      versions: ${{ steps.releases.outputs.versions }}
-    steps:
-      - name: List stable OpenWrt releases
-        id: releases
-        env:
-          GH_TOKEN: ${{ github.token }}
-          SERIES: ${{ inputs.series }}
-          TARGETS: ${{ inputs.targets }}
-          SUBTARGETS: ${{ inputs.subtargets }}
-        run: |
-          set -euo pipefail
-          if [[ -n "$TARGETS$SUBTARGETS" && ( ! "$TARGETS" =~ [^,[:space:]] || ! "$SUBTARGETS" =~ [^,[:space:]] ) ]]; then
-            echo "::error::Set both targets and subtargets, or leave both empty."
-            exit 1
-          fi
-
-          versions=$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1000 \
-            --exclude-drafts --exclude-pre-releases --json tagName |
-            jq -ce --arg series "$SERIES" '[.[].tagName
-              | select(startswith("v" + $series + ".") and test("^v[0-9]+[.][0-9]+[.][0-9]+$"))
-              | ltrimstr("v")]
-              | unique | sort_by(split(".") | map(tonumber)) | reverse')
-          if [[ "$versions" == "[]" ]]; then
-            echo "::error::No published stable releases for OpenWrt $SERIES.x."
-            exit 1
-          fi
-          echo "OpenWrt versions: $versions"
-          echo "versions=$versions" >> "$GITHUB_OUTPUT"
+    uses: ./.github/workflows/list-openwrt-versions.yml
+    with:
+      series: ${{ inputs.series }}
+      targets: ${{ inputs.targets }}
+      subtargets: ${{ inputs.subtargets }}
 
   build:
     name: OpenWrt ${{ matrix.version }}

@@ -2,6 +2,25 @@ name: Build OpenWrt Feed
 run-name: "Build feed for OpenWrt ${{ inputs.version }}"
 
 on:
+  workflow_call:
+    inputs:
+      version:
+        required: true
+        type: string
+      targets:
+        type: string
+      subtargets:
+        type: string
+    secrets:
+      # Only the key pair for the selected package format is required.
+      AWG_FEED_APK_PRIVATE_KEY:
+        required: false
+      AWG_FEED_APK_PUBLIC_KEY:
+        required: false
+      AWG_FEED_USIGN_PRIVATE_KEY:
+        required: false
+      AWG_FEED_USIGN_PUBLIC_KEY:
+        required: false
   workflow_dispatch:
     inputs:
       version:
@@ -37,11 +56,12 @@ jobs:
 
       - name: Prepare build inputs
         id: prepare-inputs
+        env:
+          VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION="${{ inputs.version }}"
           MAJOR_VERSION="${VERSION%%.*}"
-          if ! printf '%s\n' "$MAJOR_VERSION" | grep -Eq '^[0-9]+$'; then
+          if [[ ! "$MAJOR_VERSION" =~ ^[0-9]+$ ]]; then
             echo "Invalid OpenWrt version: $VERSION"
             exit 1
           fi
@@ -56,23 +76,16 @@ jobs:
             echo "package-format=apk" >> "$GITHUB_OUTPUT"
           fi
 
-          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-
-          if [ -n "${{ inputs.targets }}" ]; then
-            echo "TARGETS=${{ inputs.targets }}" >> "$GITHUB_ENV"
-          fi
-
-          if [ -n "${{ inputs.subtargets }}" ]; then
-            echo "SUBTARGETS=${{ inputs.subtargets }}" >> "$GITHUB_ENV"
-          fi
-
       - name: Install dependencies
         run: npm install
 
       - name: Generate job config
         id: generate-config
-        run: node index.js "${{ env.VERSION }}" "${{ env.TARGETS }}" "${{ env.SUBTARGETS }}"
+        run: node index.js "$VERSION" "$TARGETS" "$SUBTARGETS"
         env:
+          VERSION: ${{ inputs.version }}
+          TARGETS: ${{ inputs.targets }}
+          SUBTARGETS: ${{ inputs.subtargets }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   download-release-packages:
@@ -91,6 +104,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const crypto = require('crypto');
+            const execFile = require('util').promisify(require('child_process').execFile);
             const fs = require('fs');
             const path = require('path');
 
@@ -150,25 +164,34 @@ jobs:
               while (nextDownload < downloadQueue.length) {
                 const queueIndex = nextDownload++;
                 const { asset, assetName, feedDir } = downloadQueue[queueIndex];
-                const response = await github.request(
-                  'GET /repos/{owner}/{repo}/releases/assets/{asset_id}',
-                  {
-                    owner: context.repo.owner,
-                    repo: context.repo.repo,
-                    asset_id: asset.id,
-                    headers: { accept: 'application/octet-stream' },
-                  }
-                );
-                const contents = Buffer.from(response.data);
+                const destination = path.join(feedDir, assetName);
+                // A full series has thousands of assets. Use public downloads
+                // so they don't consume the repository's REST API quota.
+                if (context.payload.repository?.private === false && asset.browser_download_url) {
+                  await execFile('curl', [
+                    '-fsSL', '--retry', '3', '--output', destination, asset.browser_download_url,
+                  ]);
+                } else {
+                  const response = await github.request(
+                    'GET /repos/{owner}/{repo}/releases/assets/{asset_id}',
+                    {
+                      owner: context.repo.owner,
+                      repo: context.repo.repo,
+                      asset_id: asset.id,
+                      headers: { accept: 'application/octet-stream' },
+                    }
+                  );
+                  fs.writeFileSync(destination, Buffer.from(response.data));
+                }
 
                 if (asset.digest && asset.digest.startsWith('sha256:')) {
+                  const contents = fs.readFileSync(destination);
                   const actualDigest = `sha256:${crypto.createHash('sha256').update(contents).digest('hex')}`;
                   if (actualDigest !== asset.digest) {
                     throw new Error(`Digest mismatch for ${assetName}`);
                   }
                 }
 
-                fs.writeFileSync(path.join(feedDir, assetName), contents);
                 core.info(`Downloaded ${assetName}`);
               }
             }
@@ -424,9 +447,10 @@ jobs:
 
       - name: Download one OpenWrt SDK for IPK index tools
         if: steps.cache-sdk.outputs.cache-hit != 'true'
+        env:
+          VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          VERSION="${{ inputs.version }}"
           SDK_INDEX_URL="https://downloads.openwrt.org/releases/$VERSION/targets/x86/64/"
           SDK_FILE=$(curl -fsSL "$SDK_INDEX_URL" | \
             grep -Eo "openwrt-sdk-${VERSION}-x86-64_gcc-[^\"]+_musl[^\"]*\\.Linux-x86_64\\.tar\\.(xz|zst)" | \
@@ -615,8 +639,12 @@ jobs:
   deploy:
     name: Deploy feed to gh-pages
     runs-on: ubuntu-latest
-    needs: [build-feed, build-feed-ipk]
-    if: ${{ always() }}
+    needs: [generate-config, build-feed, build-feed-ipk]
+    if: ${{ !cancelled() && (needs.build-feed.result == 'success' || needs.build-feed-ipk.result == 'success') }}
+    # Restore and update the shared site under one lock, including single-version runs.
+    concurrency:
+      group: publish-openwrt-feed-gh-pages
+      queue: max
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -625,26 +653,17 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p gh-pages-content
-          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+          pages_ref=$(git ls-remote --heads origin refs/heads/gh-pages)
+          if [[ -n "$pages_ref" ]]; then
             git fetch --depth=1 origin gh-pages
-            git --work-tree=gh-pages-content checkout FETCH_HEAD -- .
+            git archive FETCH_HEAD | tar -x -C gh-pages-content
           fi
 
-      - name: Download all feed artifacts
+      - name: Download the signed feed for this version
         uses: actions/download-artifact@v4
-        continue-on-error: true
         with:
+          name: feed-${{ needs.generate-config.outputs.package-format }}-${{ inputs.version }}
           path: gh-pages-content
-          pattern: feed-*
-          merge-multiple: true
-
-      - name: Check publishable feed content
-        run: |
-          set -euo pipefail
-          if [ -z "$(find gh-pages-content -type f \( -name packages.adb -o -name Packages.gz \) -print -quit)" ]; then
-            echo "No successful feed artifacts and no existing gh-pages feed content found."
-            exit 1
-          fi
 
       - name: Generate GitHub Pages site
         run: |
