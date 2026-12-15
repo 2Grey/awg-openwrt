@@ -4,5 +4,10 @@
   "subtarget": "mt7622",
   "pkgarch": "aarch64_cortex-a53",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~2fd6ebba7d164236be638018bd983b8a-r1"
+  }
 }

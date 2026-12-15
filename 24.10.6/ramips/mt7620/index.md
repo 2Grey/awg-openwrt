@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.6_mipsel_24kc_ramips_mt7620.ipk](https://2grey.github.io/awg-openwrt/24.10.6/ramips/mt7620/kmod-amneziawg_v24.10.6_mipsel_24kc_ramips_mt7620.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.6_mipsel_24kc_ramips_mt7620.ipk](https://2grey.github.io/awg-openwrt/24.10.6/ramips/mt7620/luci-i18n-amneziawg-ru_v24.10.6_mipsel_24kc_ramips_mt7620.ipk)
 - [luci-proto-amneziawg_v24.10.6_mipsel_24kc_ramips_mt7620.ipk](https://2grey.github.io/awg-openwrt/24.10.6/ramips/mt7620/luci-proto-amneziawg_v24.10.6_mipsel_24kc_ramips_mt7620.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.6/ramips/mt7620/sha256sums.txt)

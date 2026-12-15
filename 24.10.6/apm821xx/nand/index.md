@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.6_powerpc_464fp_apm821xx_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.6/apm821xx/nand/kmod-amneziawg_v24.10.6_powerpc_464fp_apm821xx_nand.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.6_powerpc_464fp_apm821xx_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.6/apm821xx/nand/luci-i18n-amneziawg-ru_v24.10.6_powerpc_464fp_apm821xx_nand.ipk)
 - [luci-proto-amneziawg_v24.10.6_powerpc_464fp_apm821xx_nand.ipk](https://2grey.github.io/awg-openwrt/24.10.6/apm821xx/nand/luci-proto-amneziawg_v24.10.6_powerpc_464fp_apm821xx_nand.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.6/apm821xx/nand/sha256sums.txt)

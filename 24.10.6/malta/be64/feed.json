@@ -4,5 +4,10 @@
   "subtarget": "be64",
   "pkgarch": "mips64_mips64r2",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~e843e252f91e7c5fd0242794e2d161e9-r1"
+  }
 }

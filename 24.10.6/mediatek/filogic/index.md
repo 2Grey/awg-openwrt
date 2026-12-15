@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk](https://2grey.github.io/awg-openwrt/24.10.6/mediatek/filogic/kmod-amneziawg_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk](https://2grey.github.io/awg-openwrt/24.10.6/mediatek/filogic/luci-i18n-amneziawg-ru_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk)
 - [luci-proto-amneziawg_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk](https://2grey.github.io/awg-openwrt/24.10.6/mediatek/filogic/luci-proto-amneziawg_v24.10.6_aarch64_cortex-a53_mediatek_filogic.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.6/mediatek/filogic/sha256sums.txt)

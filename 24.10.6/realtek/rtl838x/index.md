@@ -49,3 +49,4 @@ opkg install amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg_v24.10.6_mips_4kec_realtek_rtl838x.ipk](https://2grey.github.io/awg-openwrt/24.10.6/realtek/rtl838x/kmod-amneziawg_v24.10.6_mips_4kec_realtek_rtl838x.ipk)
 - [luci-i18n-amneziawg-ru_v24.10.6_mips_4kec_realtek_rtl838x.ipk](https://2grey.github.io/awg-openwrt/24.10.6/realtek/rtl838x/luci-i18n-amneziawg-ru_v24.10.6_mips_4kec_realtek_rtl838x.ipk)
 - [luci-proto-amneziawg_v24.10.6_mips_4kec_realtek_rtl838x.ipk](https://2grey.github.io/awg-openwrt/24.10.6/realtek/rtl838x/luci-proto-amneziawg_v24.10.6_mips_4kec_realtek_rtl838x.ipk)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/24.10.6/realtek/rtl838x/sha256sums.txt)

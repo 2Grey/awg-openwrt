@@ -4,5 +4,10 @@
   "subtarget": "legacy",
   "pkgarch": "i386_pentium-mmx",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~ee97d5293f92b3c638bcdd277652e2fb-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "generic",
   "pkgarch": "arm_xscale",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~70f2758e1ab70c243818ee92d6bd2437-r1"
+  }
 }

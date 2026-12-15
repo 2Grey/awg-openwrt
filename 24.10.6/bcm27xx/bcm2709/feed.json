@@ -4,5 +4,10 @@
   "subtarget": "bcm2709",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~910ca1d362cc3ff4f2a1d9a4e9759bc8-r1"
+  }
 }

@@ -4,5 +4,10 @@
   "subtarget": "tiny",
   "pkgarch": "mips_24kc",
   "format": "ipk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.6.127",
+    "package_version": "6.6.127~e1bca5bb3ff5f413379ac5b6fee65104-r1"
+  }
 }

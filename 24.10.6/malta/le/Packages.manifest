@@ -21,7 +21,7 @@ Description:  Amnezia VPN — simple and free app to run a self-hosted VPN with
  `awg`, a netifd protocol helper, and a re-resolve watchdog script.
 
 Package: kmod-amneziawg
-Version: 6.6.127.3.1.20260906-r1
+Version: 6.6.127.3.1.20261113.02-r2
 Depends: kernel (=6.6.127~63d17db46430c39165ed966eeae7c9ee-r1), kmod-udptunnel4, kmod-udptunnel6, kmod-crypto-lib-chacha20poly1305, kmod-crypto-lib-curve25519
 Source: feeds/base/kmod-amneziawg
 SourceName: kmod-amneziawg
@@ -30,8 +30,8 @@ SourceDateEpoch: 1773709139
 Architecture: mipsel_24kc
 Installed-Size: 102400
 Filename: kmod-amneziawg_v24.10.6_mipsel_24kc_malta_le.ipk
-Size: 46771
-SHA256sum: 2afbdbfd0208c193d5314e41a3075b27d40e19b1e24345477e39307cd1a24efb
+Size: 46880
+SHA256sum: 87b0cbf68686296e74f86a1e72406bcd38ced7891cf3c561eb7fe1198fbe5e0d
 Description:  AmneziaWG VPN Kernel Module
 
 Package: luci-i18n-amneziawg-ru
@@ -43,14 +43,14 @@ License: Apache-2.0
 Section: luci
 SourceDateEpoch: 1773709139
 Architecture: all
-Installed-Size: 20480
+Installed-Size: 30720
 Filename: luci-i18n-amneziawg-ru_v24.10.6_mipsel_24kc_malta_le.ipk
-Size: 5557
-SHA256sum: 39732d4505a9a8360ac80da411e6b58bfae0337c5f1bfcc4da0ece85429e3a5b
+Size: 6011
+SHA256sum: 1278c74060a473a7ea96576aec87387e4485946db0e4bf05f7510b13de0ebd54
 Description:  Translation for luci-proto-amneziawg - Русский (Russian)
 
 Package: luci-proto-amneziawg
-Version: 3.1.1-r1
+Version: 3.1.1-r2
 Depends: libc, amneziawg-tools, ucode, luci-lib-uqr, resolveip
 Source: feeds/base/luci-proto-amneziawg
 SourceName: luci-proto-amneziawg
@@ -60,9 +60,9 @@ SourceDateEpoch: 1773709139
 URL: https://github.com/openwrt/luci
 Maintainer: OpenWrt LuCI community
 Architecture: all
-Installed-Size: 122880
+Installed-Size: 133120
 Filename: luci-proto-amneziawg_v24.10.6_mipsel_24kc_malta_le.ipk
-Size: 34337
-SHA256sum: 0999b659aad478213f9630a0935ef834f86e84d7d99a43d417067f5eb6d3e374
+Size: 36820
+SHA256sum: 3bd3753770e8b6a96eae3aab32ae75aee226a8640634030abe1d8b9ec177c167
 Description:  Provides support and Web UI for AmneziaWG VPN
 
