@@ -421,6 +421,12 @@ jobs:
     runs-on: ubuntu-latest
     needs: [generate-config, download-release-packages]
     if: ${{ needs.generate-config.outputs.package-format == 'ipk' }}
+    # 24.10.0 and 24.10.1 lack make-index-json.py. Only the host tools
+    # are shared; release assets and kernel metadata stay version-specific.
+    env:
+      IPK_SDK_VERSION: '24.10.8'
+      IPK_SDK_SHA256: ac4a0405d2eea821b06f93c14ba13ffa90ad0457648903df7dde02570027ab21
+      SDK_DIR: ${{ github.workspace }}/ipk-index-sdk
     defaults:
       run:
         shell: bash
@@ -435,52 +441,36 @@ jobs:
         id: cache-sdk
         uses: actions/cache@v5
         with:
-          path: openwrt-sdk-*/
-          key: ${{ runner.os }}-openwrt-${{ inputs.version }}-x86-64-ipk-index-tools
+          path: ${{ env.SDK_DIR }}
+          key: ${{ runner.os }}-openwrt-${{ env.IPK_SDK_VERSION }}-x86-64-ipk-index-tools-${{ env.IPK_SDK_SHA256 }}
 
       - name: Install SDK archive prerequisite
         if: steps.cache-sdk.outputs.cache-hit != 'true'
         run: |
           set -euo pipefail
-          sudo apt-get update
-          sudo apt-get install -y zstd
+          if ! command -v zstd >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y zstd
+          fi
 
       - name: Download one OpenWrt SDK for IPK index tools
         if: steps.cache-sdk.outputs.cache-hit != 'true'
-        env:
-          VERSION: ${{ inputs.version }}
         run: |
           set -euo pipefail
-          SDK_INDEX_URL="https://downloads.openwrt.org/releases/$VERSION/targets/x86/64/"
-          SDK_FILE=$(curl -fsSL "$SDK_INDEX_URL" | \
-            grep -Eo "openwrt-sdk-${VERSION}-x86-64_gcc-[^\"]+_musl[^\"]*\\.Linux-x86_64\\.tar\\.(xz|zst)" | \
-            head -n1 || true)
-
-          if [ -z "$SDK_FILE" ]; then
-            echo "OpenWrt x86/64 SDK not found at $SDK_INDEX_URL"
-            exit 1
-          fi
-          curl -fL --retry 3 -o "$SDK_FILE" "$SDK_INDEX_URL$SDK_FILE"
-          case "$SDK_FILE" in
-            *.tar.zst) tar -I zstd -xf "$SDK_FILE" ;;
-            *.tar.xz) tar -xf "$SDK_FILE" ;;
-            *) echo "Unsupported SDK archive: $SDK_FILE"; exit 1 ;;
-          esac
+          SDK_FILE="openwrt-sdk-${IPK_SDK_VERSION}-x86-64_gcc-13.3.0_musl.Linux-x86_64.tar.zst"
+          curl -fsSL --retry 3 -o "$SDK_FILE" \
+            "https://downloads.openwrt.org/releases/$IPK_SDK_VERSION/targets/x86/64/$SDK_FILE"
+          echo "$IPK_SDK_SHA256  $SDK_FILE" | sha256sum -c -
+          mkdir -p "$SDK_DIR"
+          zstd -dc "$SDK_FILE" | tar -xf - -C "$SDK_DIR" --strip-components=1
 
       - name: Resolve OpenWrt IPK index tools
         run: |
           set -euo pipefail
-          SDK_DIR=$(find "$GITHUB_WORKSPACE" -maxdepth 1 -name 'openwrt-sdk-*' -type d -print -quit)
-          if [ -z "$SDK_DIR" ]; then
-            echo "Extracted OpenWrt SDK directory was not found."
-            exit 1
-          fi
-          SDK_DIR=$(cd "$SDK_DIR" && pwd)
           test -x "$SDK_DIR/staging_dir/host/bin/mkhash"
           test -x "$SDK_DIR/staging_dir/host/bin/usign"
           test -x "$SDK_DIR/scripts/ipkg-make-index.sh"
           test -x "$SDK_DIR/scripts/make-index-json.py"
-          echo "SDK_DIR=$SDK_DIR" >> "$GITHUB_ENV"
 
       - name: Generate signed IPK feed indexes
         env:
