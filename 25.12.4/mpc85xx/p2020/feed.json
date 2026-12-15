@@ -4,5 +4,10 @@
   "subtarget": "p2020",
   "pkgarch": "powerpc_8548",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~0dfff36b3c3a728641d73c96cf925d07-r1"
+  }
 }

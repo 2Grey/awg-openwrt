@@ -4,5 +4,10 @@
   "subtarget": "armv8",
   "pkgarch": "aarch64_generic",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~7c623aff607c2cd3e0412bd844ec50e4-r1"
+  }
 }

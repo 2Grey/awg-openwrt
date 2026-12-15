@@ -4,5 +4,10 @@
   "subtarget": "bcm2709",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~b5532e3b2fb7847c5697db833f526990-r1"
+  }
 }

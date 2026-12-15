@@ -4,5 +4,10 @@
   "subtarget": "mikrotik",
   "pkgarch": "arm_cortex-a7_neon-vfpv4",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~f83f4d811dd049ae19bec3348e79ec1a-r1"
+  }
 }

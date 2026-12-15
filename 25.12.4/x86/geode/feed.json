@@ -4,5 +4,10 @@
   "subtarget": "geode",
   "pkgarch": "i386_pentium-mmx",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~a8dead40894260e7143abafaa3eb9501-r1"
+  }
 }

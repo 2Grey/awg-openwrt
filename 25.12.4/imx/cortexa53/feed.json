@@ -4,5 +4,10 @@
   "subtarget": "cortexa53",
   "pkgarch": "aarch64_cortex-a53",
   "format": "apk",
-  "feed": "awg"
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.87",
+    "package_version": "6.12.87~87e0ebee37cdfe68af2e68e2e5df8379-r1"
+  }
 }

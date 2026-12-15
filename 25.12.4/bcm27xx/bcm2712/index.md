@@ -47,6 +47,7 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [kmod-amneziawg-6.12.87.3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/kmod-amneziawg-6.12.87.3.1.20260812-r1.apk)
 - [kmod-amneziawg-6.12.87.3.1.20260828-r1.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/kmod-amneziawg-6.12.87.3.1.20260828-r1.apk)
 - [kmod-amneziawg-6.12.87.3.1.20260906-r1.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/kmod-amneziawg-6.12.87.3.1.20260906-r1.apk)
+- [kmod-amneziawg-6.12.87.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/kmod-amneziawg-6.12.87.3.1.20261113.02-r2.apk)
 - [kmod-amneziawg_v25.12.4_aarch64_cortex-a76_bcm27xx_bcm2712.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/kmod-amneziawg_v25.12.4_aarch64_cortex-a76_bcm27xx_bcm2712.apk)
 - [luci-i18n-amneziawg-ru-0.260807.37598.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/luci-i18n-amneziawg-ru-0.260807.37598.apk)
 - [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/luci-i18n-amneziawg-ru-0.apk)
@@ -57,3 +58,4 @@ apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
 - [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/luci-proto-amneziawg-3.1.1-r2.apk)
 - [luci-proto-amneziawg_v25.12.4_aarch64_cortex-a76_bcm27xx_bcm2712.apk](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/luci-proto-amneziawg_v25.12.4_aarch64_cortex-a76_bcm27xx_bcm2712.apk)
 - [packages.adb](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.4/bcm27xx/bcm2712/sha256sums.txt)
