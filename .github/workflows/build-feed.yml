@@ -234,9 +234,6 @@ jobs:
     defaults:
       run:
         shell: bash
-    container:
-      image: ghcr.io/openwrt/sdk:x86-64-${{ inputs.version }}
-      options: --user root
     steps:
       - name: Checkout code
         uses: actions/checkout@v7
@@ -247,22 +244,46 @@ jobs:
           name: release-packages-${{ inputs.version }}
           path: feed-publish
 
+      - name: Download OpenWrt SDK for APK index tools
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          if ! command -v zstd >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y zstd
+          fi
+
+          cd "$RUNNER_TEMP"
+          SDK_DIR="$RUNNER_TEMP/apk-index-sdk"
+          SDK_BASE_URL="https://downloads.openwrt.org/releases/$VERSION/targets/x86/64"
+          if ! SDK_ENTRY=$(curl -fsSL --retry 3 "$SDK_BASE_URL/sha256sums" | \
+            awk -v prefix="openwrt-sdk-$VERSION-x86-64_gcc-" '
+              { sub(/^\*/, "", $2) }
+              index($2, prefix) == 1 && $2 ~ /_musl\.Linux-x86_64\.tar\.zst$/ {
+                print $1, $2
+                matches++
+              }
+              END { if (matches != 1) exit 1 }
+            '); then
+            echo "Expected one x86/64 SDK for OpenWrt $VERSION in $SDK_BASE_URL/sha256sums"
+            exit 1
+          fi
+          read -r SDK_SHA256 SDK_FILE <<< "$SDK_ENTRY"
+          curl -fsSL --retry 3 -o "$SDK_FILE" "$SDK_BASE_URL/$SDK_FILE"
+          printf '%s  %s\n' "$SDK_SHA256" "$SDK_FILE" | sha256sum -c -
+          mkdir -p "$SDK_DIR"
+          zstd -dc "$SDK_FILE" | tar -xf - -C "$SDK_DIR" --strip-components=1
+          rm "$SDK_FILE"
+          echo "SDK_DIR=$SDK_DIR" >> "$GITHUB_ENV"
+
       - name: Generate signed APK feed indexes
         env:
           AWG_FEED_APK_PRIVATE_KEY: ${{ secrets.AWG_FEED_APK_PRIVATE_KEY }}
           AWG_FEED_APK_PUBLIC_KEY: ${{ secrets.AWG_FEED_APK_PUBLIC_KEY }}
         run: |
           set -euo pipefail
-          SDK_DIR="${OPENWRT_SDK_DIR:-/builder}"
-          if [ ! -d "$SDK_DIR" ]; then
-            echo "OpenWrt SDK directory not found: $SDK_DIR"
-            exit 1
-          fi
-          SDK_DIR=$(cd "$SDK_DIR" && pwd)
           cd "$SDK_DIR"
-          if [ ! -d scripts ]; then
-            ./setup.sh
-          fi
 
           APK_BIN="$SDK_DIR/staging_dir/host/bin/apk"
           INDEX_JSON_SCRIPT="$SDK_DIR/scripts/make-index-json.py"
@@ -370,7 +391,7 @@ jobs:
               metadata = json.loads(metadata_path.read_text())
               package_format = metadata["format"]
               if package_format == "apk":
-                  sdk = Path(os.environ.get("OPENWRT_SDK_DIR", "/builder"))
+                  sdk = Path(os.environ["SDK_DIR"])
                   output = subprocess.check_output([
                       str(sdk / "staging_dir/host/bin/apk"),
                       "adbdump", "--format", "json", str(directory / "packages.adb"),
