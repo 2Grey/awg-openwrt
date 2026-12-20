@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "bcm47xx",
+  "subtarget": "mips74k",
+  "pkgarch": "mipsel_74kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~23bd28c9f8e98c14d7932c10c49c6e9a-r1"
+  }
+}

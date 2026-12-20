@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "apm821xx",
+  "subtarget": "nand",
+  "pkgarch": "powerpc_464fp",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~ac13d0830915ace2474883782458e12b-r1"
+  }
+}

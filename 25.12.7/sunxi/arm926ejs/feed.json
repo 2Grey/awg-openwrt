@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "sunxi",
+  "subtarget": "arm926ejs",
+  "pkgarch": "arm_arm926ej-s",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~ffc636a429f3735b8585eee03b1ad1ff-r1"
+  }
+}

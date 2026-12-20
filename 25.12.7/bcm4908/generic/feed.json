@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "bcm4908",
+  "subtarget": "generic",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~b8a8fa8f4fbbd6ae7292fee0669b8b40-r1"
+  }
+}

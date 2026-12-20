@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ramips",
+  "subtarget": "rt305x",
+  "pkgarch": "mipsel_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~bc015fa936ff555764772db88fc420e1-r1"
+  }
+}

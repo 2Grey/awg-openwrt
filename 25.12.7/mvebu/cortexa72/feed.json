@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mvebu",
+  "subtarget": "cortexa72",
+  "pkgarch": "aarch64_cortex-a72",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~215d65c7e90c1a5d8f8714c6d193e317-r1"
+  }
+}

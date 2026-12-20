@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "layerscape",
+  "subtarget": "armv8_64b",
+  "pkgarch": "aarch64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~14e93908e4c4ecb763eae66430c56c53-r1"
+  }
+}

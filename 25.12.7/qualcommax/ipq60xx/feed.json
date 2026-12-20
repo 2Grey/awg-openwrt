@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "qualcommax",
+  "subtarget": "ipq60xx",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~36736c774409ebe9b489457ed0ce7c0b-r1"
+  }
+}

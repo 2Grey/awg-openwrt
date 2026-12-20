@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "pistachio",
+  "subtarget": "generic",
+  "pkgarch": "mipsel_24kc_24kf",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~b3b69b5c8ea9c5455f912401b6faf667-r1"
+  }
+}

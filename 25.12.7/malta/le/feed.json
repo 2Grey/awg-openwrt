@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "malta",
+  "subtarget": "le",
+  "pkgarch": "mipsel_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~26048272d23a56ec0c8e2e924e6cb0c0-r1"
+  }
+}

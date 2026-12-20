@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "lantiq",
+  "subtarget": "xway",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~76c367d9aca3d672defdba20ea4c16aa-r1"
+  }
+}

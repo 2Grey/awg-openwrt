@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "omap",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a8_vfpv3",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~1275058701647e9e12c3ea282382dcd2-r1"
+  }
+}

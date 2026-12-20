@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mvebu",
+  "subtarget": "cortexa9",
+  "pkgarch": "arm_cortex-a9_vfpv3-d16",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~aa9932e0116a0cc8040c631c90cc2541-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "realtek",
+  "subtarget": "rtl930x",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~953efba701ce2f4582b4817453b92f77-r1"
+  }
+}

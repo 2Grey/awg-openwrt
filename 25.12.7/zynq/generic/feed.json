@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "zynq",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9_neon",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~40277a98885c48c56a26f4a52fbf5e81-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "x86",
+  "subtarget": "64",
+  "pkgarch": "x86_64",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~4ccadfe0a10b67abfe7925d582844108-r1"
+  }
+}

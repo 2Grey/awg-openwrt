@@ -1,0 +1,48 @@
+---
+layout: default
+title: "OpenWrt 25.12.7 x86/64"
+---
+
+# AmneziaWG feed
+
+Index of [(root)](https://2grey.github.io/awg-openwrt/) / [25.12.7](https://2grey.github.io/awg-openwrt/25.12.7/) / [x86](https://2grey.github.io/awg-openwrt/25.12.7/x86/)
+
+- OpenWrt version: `25.12.7`
+- Target: `x86`
+- Subtarget: `64`
+- Package architecture: `x86_64`
+- Package format: `apk`
+
+## Upstream OpenWrt target
+
+[https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/](https://downloads.openwrt.org/releases/25.12.7/targets/x86/64/)
+
+
+## Configure Feed
+
+```sh
+mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/awg-openwrt-feed.pem "https://2grey.github.io/awg-openwrt/keys/awg-openwrt-feed.pem"
+echo "https://2grey.github.io/awg-openwrt/25.12.7/x86/64/packages.adb" >> /etc/apk/repositories.d/customfeeds.list
+```
+
+## Install Packages
+
+```sh
+apk update
+apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
+```
+
+
+<script src="https://2grey.github.io/awg-openwrt/assets/copy-code.js?v=2"></script>
+
+## Feed files
+
+- [amneziawg-tools-3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/amneziawg-tools-3.1.20260812-r1.apk)
+- [feed.json](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/feed.json)
+- [index.json](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/index.json)
+- [kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk)
+- [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/luci-i18n-amneziawg-ru-0.apk)
+- [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/luci-proto-amneziawg-3.1.1-r2.apk)
+- [packages.adb](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.7/x86/64/sha256sums.txt)

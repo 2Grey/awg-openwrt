@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "sifiveu",
+  "subtarget": "generic",
+  "pkgarch": "riscv64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~246c04a68a303c4f621fd5f00487f47d-r1"
+  }
+}

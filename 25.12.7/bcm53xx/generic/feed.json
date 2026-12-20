@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "bcm53xx",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~a10563bdb56c960e295b0c09aaeb32e5-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ramips",
+  "subtarget": "mt76x8",
+  "pkgarch": "mipsel_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~78608a14c7bef7b00a847b58e6ce0f2a-r1"
+  }
+}

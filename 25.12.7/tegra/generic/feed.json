@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "tegra",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a9_vfpv3-d16",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~0a25903504969f6f5b9d62864b66d5f5-r1"
+  }
+}

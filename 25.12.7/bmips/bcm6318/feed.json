@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "bmips",
+  "subtarget": "bcm6318",
+  "pkgarch": "mips_mips32",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~f20afcb1eb07d09ee836c5e8001abf4d-r1"
+  }
+}

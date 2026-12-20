@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "realtek",
+  "subtarget": "rtl838x",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~d0cead8be9cb51cb1e54e5ad899c23c7-r1"
+  }
+}

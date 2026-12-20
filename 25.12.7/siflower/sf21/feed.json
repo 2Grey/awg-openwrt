@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "siflower",
+  "subtarget": "sf21",
+  "pkgarch": "riscv64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~795a22442727cd09fecc304427983053-r1"
+  }
+}

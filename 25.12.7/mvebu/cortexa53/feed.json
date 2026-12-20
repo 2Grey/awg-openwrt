@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mvebu",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~628ca53317df1a61bae425e142f47ee4-r1"
+  }
+}

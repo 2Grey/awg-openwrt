@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "x86",
+  "subtarget": "legacy",
+  "pkgarch": "i386_pentium-mmx",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~eb671606c5f64442185ad52fc4324808-r1"
+  }
+}

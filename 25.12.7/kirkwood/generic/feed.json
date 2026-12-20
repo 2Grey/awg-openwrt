@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "kirkwood",
+  "subtarget": "generic",
+  "pkgarch": "arm_xscale",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~f11fd70a7fd18027c2c52c99dc9251b0-r1"
+  }
+}

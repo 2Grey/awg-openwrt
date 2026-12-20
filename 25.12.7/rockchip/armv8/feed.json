@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "rockchip",
+  "subtarget": "armv8",
+  "pkgarch": "aarch64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~4efc194b1e2204eb1f0d7a0bab8995dc-r1"
+  }
+}

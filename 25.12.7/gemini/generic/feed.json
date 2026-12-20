@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "gemini",
+  "subtarget": "generic",
+  "pkgarch": "arm_fa526",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~f5a26d707e61743381e8c18b241fa522-r1"
+  }
+}

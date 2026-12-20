@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "loongarch64",
+  "subtarget": "generic",
+  "pkgarch": "loongarch64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~855d739cfb3938d53aaf236ed7c65247-r1"
+  }
+}

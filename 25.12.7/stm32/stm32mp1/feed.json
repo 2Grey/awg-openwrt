@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "stm32",
+  "subtarget": "stm32mp1",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~d7cf83edeabd2b7c13b562be8fa1ceca-r1"
+  }
+}

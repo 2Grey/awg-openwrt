@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "qoriq",
+  "subtarget": "generic",
+  "pkgarch": "powerpc64_e5500",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~b790052cc2578d4f4efec7c5029f7c27-r1"
+  }
+}

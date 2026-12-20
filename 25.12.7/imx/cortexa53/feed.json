@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "imx",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~9ea8d5c24b225186df8d83fb603083b6-r1"
+  }
+}

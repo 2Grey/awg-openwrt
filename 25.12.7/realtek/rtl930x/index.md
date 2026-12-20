@@ -1,0 +1,48 @@
+---
+layout: default
+title: "OpenWrt 25.12.7 realtek/rtl930x"
+---
+
+# AmneziaWG feed
+
+Index of [(root)](https://2grey.github.io/awg-openwrt/) / [25.12.7](https://2grey.github.io/awg-openwrt/25.12.7/) / [realtek](https://2grey.github.io/awg-openwrt/25.12.7/realtek/)
+
+- OpenWrt version: `25.12.7`
+- Target: `realtek`
+- Subtarget: `rtl930x`
+- Package architecture: `mips_24kc`
+- Package format: `apk`
+
+## Upstream OpenWrt target
+
+[https://downloads.openwrt.org/releases/25.12.7/targets/realtek/rtl930x/](https://downloads.openwrt.org/releases/25.12.7/targets/realtek/rtl930x/)
+
+
+## Configure Feed
+
+```sh
+mkdir -p /etc/apk/keys
+wget -O /etc/apk/keys/awg-openwrt-feed.pem "https://2grey.github.io/awg-openwrt/keys/awg-openwrt-feed.pem"
+echo "https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/packages.adb" >> /etc/apk/repositories.d/customfeeds.list
+```
+
+## Install Packages
+
+```sh
+apk update
+apk add amneziawg-tools kmod-amneziawg luci-proto-amneziawg
+```
+
+
+<script src="https://2grey.github.io/awg-openwrt/assets/copy-code.js?v=2"></script>
+
+## Feed files
+
+- [amneziawg-tools-3.1.20260812-r1.apk](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/amneziawg-tools-3.1.20260812-r1.apk)
+- [feed.json](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/feed.json)
+- [index.json](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/index.json)
+- [kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/kmod-amneziawg-6.12.122.3.1.20261113.02-r2.apk)
+- [luci-i18n-amneziawg-ru-0.apk](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/luci-i18n-amneziawg-ru-0.apk)
+- [luci-proto-amneziawg-3.1.1-r2.apk](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/luci-proto-amneziawg-3.1.1-r2.apk)
+- [packages.adb](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/packages.adb)
+- [sha256sums.txt](https://2grey.github.io/awg-openwrt/25.12.7/realtek/rtl930x/sha256sums.txt)

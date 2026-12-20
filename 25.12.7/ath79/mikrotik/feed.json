@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ath79",
+  "subtarget": "mikrotik",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~5c72521d8e3a5c458ce6154cd5d91f9e-r1"
+  }
+}

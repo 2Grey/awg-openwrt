@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "starfive",
+  "subtarget": "generic",
+  "pkgarch": "riscv64_generic",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~a2215560625f5f2a89050f5e3bafb33e-r1"
+  }
+}

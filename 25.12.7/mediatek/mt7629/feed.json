@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mediatek",
+  "subtarget": "mt7629",
+  "pkgarch": "arm_cortex-a7",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~4c1a9a3928545c6ea558d5624da7a07f-r1"
+  }
+}

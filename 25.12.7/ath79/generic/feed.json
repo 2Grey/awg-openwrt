@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ath79",
+  "subtarget": "generic",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~22ab42ff01a919b2acd94f7f9a9b8952-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "realtek",
+  "subtarget": "rtl931x_nand",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~52e8e08f6a3ac7b6f6d74f9e533a9ba3-r1"
+  }
+}

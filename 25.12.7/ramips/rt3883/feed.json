@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ramips",
+  "subtarget": "rt3883",
+  "pkgarch": "mipsel_74kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~d7ae8166d863033a1218da7cda05d642-r1"
+  }
+}

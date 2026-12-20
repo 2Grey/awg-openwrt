@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "at91",
+  "subtarget": "sama7",
+  "pkgarch": "arm_cortex-a7_vfpv4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~8749a3c4966890a8cbf5f35974252f15-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "bcm27xx",
+  "subtarget": "bcm2712",
+  "pkgarch": "aarch64_cortex-a76",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~4e72e1b29e3bb72a4561201b2b114f7b-r1"
+  }
+}

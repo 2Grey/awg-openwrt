@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "malta",
+  "subtarget": "le64",
+  "pkgarch": "mips64el_mips64r2",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~3a28666650dc327f4428a2b3dce4e313-r1"
+  }
+}

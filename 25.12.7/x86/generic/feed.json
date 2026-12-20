@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "x86",
+  "subtarget": "generic",
+  "pkgarch": "i386_pentium4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~329acfb1be94874eb0eb5aa6f2487d60-r1"
+  }
+}

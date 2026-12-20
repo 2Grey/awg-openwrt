@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "realtek",
+  "subtarget": "rtl839x",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~122bf3f23d850b055d0054bb6f5bd1fb-r1"
+  }
+}

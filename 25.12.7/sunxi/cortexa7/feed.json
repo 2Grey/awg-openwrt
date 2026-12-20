@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "sunxi",
+  "subtarget": "cortexa7",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~cd70b4339c28c588d66737d8a560df84-r1"
+  }
+}

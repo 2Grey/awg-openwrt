@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mediatek",
+  "subtarget": "mt7623",
+  "pkgarch": "arm_cortex-a7_neon-vfpv4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~1a0849990f07adce40a35a2b9a620863-r1"
+  }
+}

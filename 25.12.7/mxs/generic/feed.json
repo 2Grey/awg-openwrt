@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mxs",
+  "subtarget": "generic",
+  "pkgarch": "arm_arm926ej-s",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~e3db872fe53512576da0aac1fb0544bb-r1"
+  }
+}

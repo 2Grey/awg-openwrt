@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "lantiq",
+  "subtarget": "xrx200",
+  "pkgarch": "mips_24kc",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~66e7a57446ea6869b0e3e3d0961f8abf-r1"
+  }
+}

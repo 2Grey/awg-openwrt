@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ipq806x",
+  "subtarget": "generic",
+  "pkgarch": "arm_cortex-a15_neon-vfpv4",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~793b129ab9687617f5b5be0e6230393e-r1"
+  }
+}

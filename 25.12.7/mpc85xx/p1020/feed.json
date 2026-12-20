@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mpc85xx",
+  "subtarget": "p1020",
+  "pkgarch": "powerpc_8548",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~f13029cf92f62203cb5524ba985cd033-r1"
+  }
+}

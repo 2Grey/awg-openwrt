@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "mediatek",
+  "subtarget": "mt7622",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~30e4de7b4a725a404b096d4b90611e62-r1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "ixp4xx",
+  "subtarget": "generic",
+  "pkgarch": "armeb_xscale",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~ed86d5713320e45aa0dc6b524d15eba2-r1"
+  }
+}

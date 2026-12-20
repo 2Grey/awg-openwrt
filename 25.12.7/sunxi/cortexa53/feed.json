@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "sunxi",
+  "subtarget": "cortexa53",
+  "pkgarch": "aarch64_cortex-a53",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~6f4d83828096dea6514d815f712ce504-r1"
+  }
+}

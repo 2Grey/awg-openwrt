@@ -1,0 +1,13 @@
+{
+  "version": "25.12.7",
+  "target": "x86",
+  "subtarget": "geode",
+  "pkgarch": "i386_pentium-mmx",
+  "format": "apk",
+  "feed": "awg",
+  "schema_version": 1,
+  "kernel": {
+    "version": "6.12.122",
+    "package_version": "6.12.122~77892e42e71bd65392651f8d6bca21ba-r1"
+  }
+}
